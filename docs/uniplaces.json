@@ -2,8 +2,25 @@
  "provider": "Ultra Rooms",
  "source": "SON (System Obsługi Najmu)",
  "integration_type": "availabilities_and_price",
- "updated_at": "2026-12-07T08:39:37+00:00",
+ "updated_at": "2026-12-07T09:02:38+00:00",
  "listings": [
+  {
+   "listing_reference_id": "182",
+   "property_reference_id": "49",
+   "address": "ALEJA KEN 56/26, 02-797 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "02-797",
+   "room_name": "Cała nieruchomość",
+   "size_sqm": 0,
+   "available_from": "2026-12-07",
+   "blocked_periods": [],
+   "currency_code": "PLN",
+   "rents": 5200,
+   "deposit": {
+    "currency": "PLN",
+    "value": 5200
+   }
+  },
   {
    "listing_reference_id": "110",
    "property_reference_id": "41",
