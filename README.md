@@ -40,6 +40,6 @@ gh workflow run feed.yml -R MrCanon19/ultra-feed                                
 - Dane: pokoje, ceny, kaucje i rezerwacje z SON; bez archiwalnych, bez ceny i z `pomin.json`.
 - Wyłączenie mieszkania = wpis w `pomin.json`.
 - Awaria SON albo nagły spadek liczby pokoi = błąd workflow, zostaje stary plik, mail od GitHuba.
-- Uniplaces dostał adres 07.12; Spotahome czeka na Hollie (SON nie ma zdjęć ani współrzędnych).
+- Uniplaces dostał adres 07.12; Hollie (Spotahome) dostała pytania 07.12, czekamy (SON nie ma zdjęć ani współrzędnych).
 - Całość mieszkania i jego pokoje blokują się wzajemnie.
 - Po końcu pracy w SON (najpóźniej 15.12.2026) sprawdzić, czy `SON_TOKEN` nadal działa.
