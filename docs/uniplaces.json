@@ -1,0 +1,4098 @@
+{
+ "provider": "Ultra Rooms",
+ "source": "SON (System Obsługi Najmu)",
+ "integration_type": "availabilities_and_price",
+ "updated_at": "2026-12-07T08:39:37+00:00",
+ "listings": [
+  {
+   "listing_reference_id": "182",
+   "property_reference_id": "49",
+   "address": "ALEJA KEN 56/26, 02-797 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "02-797",
+   "room_name": "Cała nieruchomość",
+   "size_sqm": 0,
+   "available_from": "2026-12-07",
+   "blocked_periods": [],
+   "currency_code": "PLN",
+   "rents": 5200,
+   "deposit": {
+    "currency": "PLN",
+    "value": 5200
+   }
+  },
+  {
+   "listing_reference_id": "110",
+   "property_reference_id": "41",
+   "address": "Aleja Niepodległości 118/9, 02-577 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "02-577",
+   "room_name": "Room 1",
+   "size_sqm": 0,
+   "available_from": "2027-03-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-28"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2100,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2100
+   }
+  },
+  {
+   "listing_reference_id": "111",
+   "property_reference_id": "41",
+   "address": "Aleja Niepodległości 118/9, 02-577 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "02-577",
+   "room_name": "Room 2",
+   "size_sqm": 0,
+   "available_from": "2027-03-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-28"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2100,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2100
+   }
+  },
+  {
+   "listing_reference_id": "112",
+   "property_reference_id": "41",
+   "address": "Aleja Niepodległości 118/9, 02-577 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "02-577",
+   "room_name": "Room 3",
+   "size_sqm": 0,
+   "available_from": "2027-07-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-06-30"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2100,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2100
+   }
+  },
+  {
+   "listing_reference_id": "143",
+   "property_reference_id": "61",
+   "address": "Aleja Solidarności 129/131/120, 02-508 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "02-508",
+   "room_name": "Room 1",
+   "size_sqm": 8,
+   "available_from": "2026-12-07",
+   "blocked_periods": [
+    {
+     "from": "2026-12-18",
+     "to": "2027-02-01"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2000,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2000
+   }
+  },
+  {
+   "listing_reference_id": "144",
+   "property_reference_id": "61",
+   "address": "Aleja Solidarności 129/131/120, 02-508 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "02-508",
+   "room_name": "Room 2",
+   "size_sqm": 8,
+   "available_from": "2026-12-07",
+   "blocked_periods": [],
+   "currency_code": "PLN",
+   "rents": 2000,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2000
+   }
+  },
+  {
+   "listing_reference_id": "145",
+   "property_reference_id": "61",
+   "address": "Aleja Solidarności 129/131/120, 02-508 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "02-508",
+   "room_name": "Room 3",
+   "size_sqm": 8,
+   "available_from": "2026-12-21",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2026-12-20"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2000,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2000
+   }
+  },
+  {
+   "listing_reference_id": "146",
+   "property_reference_id": "61",
+   "address": "Aleja Solidarności 129/131/120, 02-508 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "02-508",
+   "room_name": "Room 4",
+   "size_sqm": 10,
+   "available_from": "2027-02-08",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-07"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2000,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2000
+   }
+  },
+  {
+   "listing_reference_id": "147",
+   "property_reference_id": "61",
+   "address": "Aleja Solidarności 129/131/120, 02-508 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "02-508",
+   "room_name": "Room 5",
+   "size_sqm": 10,
+   "available_from": "2026-12-07",
+   "blocked_periods": [
+    {
+     "from": "2026-12-18",
+     "to": "2027-06-30"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2000,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2000
+   }
+  },
+  {
+   "listing_reference_id": "52",
+   "property_reference_id": "15",
+   "address": "Aleja Solidarności 159/21, 00-877 Warszawa, Centrum",
+   "city": "Warszawa",
+   "postal_code": "00-877",
+   "room_name": "Room 1",
+   "size_sqm": 10,
+   "available_from": "2027-02-16",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-15"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2200,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2200
+   }
+  },
+  {
+   "listing_reference_id": "53",
+   "property_reference_id": "15",
+   "address": "Aleja Solidarności 159/21, 00-877 Warszawa, Centrum",
+   "city": "Warszawa",
+   "postal_code": "00-877",
+   "room_name": "Room 2",
+   "size_sqm": 10,
+   "available_from": "2027-02-16",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-15"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2200,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2200
+   }
+  },
+  {
+   "listing_reference_id": "54",
+   "property_reference_id": "15",
+   "address": "Aleja Solidarności 159/21, 00-877 Warszawa, Centrum",
+   "city": "Warszawa",
+   "postal_code": "00-877",
+   "room_name": "Room 3",
+   "size_sqm": 15,
+   "available_from": "2027-02-16",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-15"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2400,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2400
+   }
+  },
+  {
+   "listing_reference_id": "106",
+   "property_reference_id": "42",
+   "address": "Aleja Solidarności 161/119, 00-877 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "00-877",
+   "room_name": "Room 1",
+   "size_sqm": 0,
+   "available_from": "2027-02-16",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-15"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2000,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2000
+   }
+  },
+  {
+   "listing_reference_id": "107",
+   "property_reference_id": "42",
+   "address": "Aleja Solidarności 161/119, 00-877 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "00-877",
+   "room_name": "Room 2",
+   "size_sqm": 0,
+   "available_from": "2027-02-16",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-15"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2000,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2000
+   }
+  },
+  {
+   "listing_reference_id": "108",
+   "property_reference_id": "42",
+   "address": "Aleja Solidarności 161/119, 00-877 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "00-877",
+   "room_name": "Room 3",
+   "size_sqm": 0,
+   "available_from": "2027-03-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-28"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2000,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2000
+   }
+  },
+  {
+   "listing_reference_id": "109",
+   "property_reference_id": "42",
+   "address": "Aleja Solidarności 161/119, 00-877 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "00-877",
+   "room_name": "Room 4",
+   "size_sqm": 0,
+   "available_from": "2027-02-16",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-15"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2000,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2000
+   }
+  },
+  {
+   "listing_reference_id": "84",
+   "property_reference_id": "29",
+   "address": "Aleja Solidarności 92/6, 02-577 Warszawa, Śródmieście",
+   "city": "Warszawa",
+   "postal_code": "02-577",
+   "room_name": "Room 1",
+   "size_sqm": 10,
+   "available_from": "2027-02-15",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-14"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2400,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2400
+   }
+  },
+  {
+   "listing_reference_id": "85",
+   "property_reference_id": "29",
+   "address": "Aleja Solidarności 92/6, 02-577 Warszawa, Śródmieście",
+   "city": "Warszawa",
+   "postal_code": "02-577",
+   "room_name": "Room 2",
+   "size_sqm": 10,
+   "available_from": "2027-03-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-28"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2100,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2100
+   }
+  },
+  {
+   "listing_reference_id": "86",
+   "property_reference_id": "29",
+   "address": "Aleja Solidarności 92/6, 02-577 Warszawa, Śródmieście",
+   "city": "Warszawa",
+   "postal_code": "02-577",
+   "room_name": "Room 3",
+   "size_sqm": 10,
+   "available_from": "2027-02-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-01-31"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2400,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2400
+   }
+  },
+  {
+   "listing_reference_id": "88",
+   "property_reference_id": "29",
+   "address": "Aleja Solidarności 92/6, 02-577 Warszawa, Śródmieście",
+   "city": "Warszawa",
+   "postal_code": "02-577",
+   "room_name": "Room 4",
+   "size_sqm": 10,
+   "available_from": "2027-03-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-28"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2400,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2400
+   }
+  },
+  {
+   "listing_reference_id": "95",
+   "property_reference_id": "34",
+   "address": "Armii Ludowej 4/9, 00-632 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "00-632",
+   "room_name": "Room 1",
+   "size_sqm": 15,
+   "available_from": "2027-03-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-28"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2400,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2400
+   }
+  },
+  {
+   "listing_reference_id": "96",
+   "property_reference_id": "34",
+   "address": "Armii Ludowej 4/9, 00-632 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "00-632",
+   "room_name": "Room 2",
+   "size_sqm": 10,
+   "available_from": "2027-02-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-01-31"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2100,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2100
+   }
+  },
+  {
+   "listing_reference_id": "97",
+   "property_reference_id": "34",
+   "address": "Armii Ludowej 4/9, 00-632 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "00-632",
+   "room_name": "Room 3",
+   "size_sqm": 8,
+   "available_from": "2027-03-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-28"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2000,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2000
+   }
+  },
+  {
+   "listing_reference_id": "98",
+   "property_reference_id": "34",
+   "address": "Armii Ludowej 4/9, 00-632 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "00-632",
+   "room_name": "Room 4",
+   "size_sqm": 10,
+   "available_from": "2027-03-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-28"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2200,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2200
+   }
+  },
+  {
+   "listing_reference_id": "189",
+   "property_reference_id": "60",
+   "address": "Batorego 33/77, 02-591 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "02-591",
+   "room_name": "Cała nieruchomość",
+   "size_sqm": 0,
+   "available_from": "2026-12-07",
+   "blocked_periods": [],
+   "currency_code": "PLN",
+   "rents": 4500,
+   "deposit": {
+    "currency": "PLN",
+    "value": 4500
+   }
+  },
+  {
+   "listing_reference_id": "184",
+   "property_reference_id": "51",
+   "address": "Bergamotki 1/24, 02-758 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "02-758",
+   "room_name": "Cała nieruchomość",
+   "size_sqm": 0,
+   "available_from": "2026-12-21",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2026-12-20"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 5500,
+   "deposit": {
+    "currency": "PLN",
+    "value": 5500
+   }
+  },
+  {
+   "listing_reference_id": "74",
+   "property_reference_id": "23",
+   "address": "Blaszana 2/27, 03-703 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "03-703",
+   "room_name": "Room 1",
+   "size_sqm": 12,
+   "available_from": "2027-02-16",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-15"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2400,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2400
+   }
+  },
+  {
+   "listing_reference_id": "75",
+   "property_reference_id": "23",
+   "address": "Blaszana 2/27, 03-703 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "03-703",
+   "room_name": "Room 2",
+   "size_sqm": 12,
+   "available_from": "2027-02-16",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-15"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2600,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2600
+   }
+  },
+  {
+   "listing_reference_id": "49",
+   "property_reference_id": "14",
+   "address": "Brożka 2A/40, 01-442 Warszawa, Wola",
+   "city": "Warszawa",
+   "postal_code": "01-442",
+   "room_name": "Room 1",
+   "size_sqm": 12,
+   "available_from": "2027-09-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-08-31"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2200,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2200
+   }
+  },
+  {
+   "listing_reference_id": "50",
+   "property_reference_id": "14",
+   "address": "Brożka 2A/40, 01-442 Warszawa, Wola",
+   "city": "Warszawa",
+   "postal_code": "01-442",
+   "room_name": "Room 2",
+   "size_sqm": 14,
+   "available_from": "2027-03-08",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-03-07"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2300,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2300
+   }
+  },
+  {
+   "listing_reference_id": "240",
+   "property_reference_id": "85",
+   "address": "Chmielna 35/1, 00-021 Warszawa, Śródmieście",
+   "city": "Warszawa",
+   "postal_code": "00-021",
+   "room_name": "Room 1",
+   "size_sqm": 20,
+   "available_from": "2027-02-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-01-31"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2700,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2700
+   }
+  },
+  {
+   "listing_reference_id": "239",
+   "property_reference_id": "85",
+   "address": "Chmielna 35/1, 00-021 Warszawa, Śródmieście",
+   "city": "Warszawa",
+   "postal_code": "00-021",
+   "room_name": "Room 2",
+   "size_sqm": 20,
+   "available_from": "2027-02-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-01-31"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2500,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2500
+   }
+  },
+  {
+   "listing_reference_id": "172",
+   "property_reference_id": "24",
+   "address": "Chłodna 11/1108, 00-891 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "00-891",
+   "room_name": "Cała nieruchomość",
+   "size_sqm": 0,
+   "available_from": "2027-01-03",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-01-02"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 4200,
+   "deposit": {
+    "currency": "PLN",
+    "value": 4200
+   }
+  },
+  {
+   "listing_reference_id": "131",
+   "property_reference_id": "55",
+   "address": "Chłodna 2/18/22, 00-891 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "00-891",
+   "room_name": "Room 1",
+   "size_sqm": 0,
+   "available_from": "2027-07-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-06-30"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2500,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2500
+   }
+  },
+  {
+   "listing_reference_id": "132",
+   "property_reference_id": "55",
+   "address": "Chłodna 2/18/22, 00-891 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "00-891",
+   "room_name": "Room 2",
+   "size_sqm": 0,
+   "available_from": "2027-07-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-06-30"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2000,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2000
+   }
+  },
+  {
+   "listing_reference_id": "133",
+   "property_reference_id": "55",
+   "address": "Chłodna 2/18/22, 00-891 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "00-891",
+   "room_name": "Room 3",
+   "size_sqm": 0,
+   "available_from": "2027-07-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-06-30"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2000,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2000
+   }
+  },
+  {
+   "listing_reference_id": "81",
+   "property_reference_id": "28",
+   "address": "Chłodna 2/18/28, 00-891 Warszawa, Wola",
+   "city": "Warszawa",
+   "postal_code": "00-891",
+   "room_name": "Room 1",
+   "size_sqm": 18,
+   "available_from": "2027-02-16",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-15"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2500,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2500
+   }
+  },
+  {
+   "listing_reference_id": "82",
+   "property_reference_id": "28",
+   "address": "Chłodna 2/18/28, 00-891 Warszawa, Wola",
+   "city": "Warszawa",
+   "postal_code": "00-891",
+   "room_name": "Room 2",
+   "size_sqm": 8,
+   "available_from": "2027-02-16",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-15"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2000,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2000
+   }
+  },
+  {
+   "listing_reference_id": "83",
+   "property_reference_id": "28",
+   "address": "Chłodna 2/18/28, 00-891 Warszawa, Wola",
+   "city": "Warszawa",
+   "postal_code": "00-891",
+   "room_name": "Room 3",
+   "size_sqm": 10,
+   "available_from": "2027-03-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-28"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2000,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2000
+   }
+  },
+  {
+   "listing_reference_id": "125",
+   "property_reference_id": "45",
+   "address": "Czapelska 26/31, 04-081 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "04-081",
+   "room_name": "Room 1",
+   "size_sqm": 0,
+   "available_from": "2027-02-15",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-14"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2000,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2000
+   }
+  },
+  {
+   "listing_reference_id": "126",
+   "property_reference_id": "45",
+   "address": "Czapelska 26/31, 04-081 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "04-081",
+   "room_name": "Room 2",
+   "size_sqm": 0,
+   "available_from": "2027-02-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-01-31"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 1800,
+   "deposit": {
+    "currency": "PLN",
+    "value": 1800
+   }
+  },
+  {
+   "listing_reference_id": "127",
+   "property_reference_id": "45",
+   "address": "Czapelska 26/31, 04-081 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "04-081",
+   "room_name": "Room 3",
+   "size_sqm": 0,
+   "available_from": "2027-08-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-07-31"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 1800,
+   "deposit": {
+    "currency": "PLN",
+    "value": 1800
+   }
+  },
+  {
+   "listing_reference_id": "128",
+   "property_reference_id": "45",
+   "address": "Czapelska 26/31, 04-081 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "04-081",
+   "room_name": "Room 4",
+   "size_sqm": 0,
+   "available_from": "2027-03-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-28"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 1800,
+   "deposit": {
+    "currency": "PLN",
+    "value": 1800
+   }
+  },
+  {
+   "listing_reference_id": "129",
+   "property_reference_id": "45",
+   "address": "Czapelska 26/31, 04-081 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "04-081",
+   "room_name": "Room 5",
+   "size_sqm": 0,
+   "available_from": "2027-07-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-06-30"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 1800,
+   "deposit": {
+    "currency": "PLN",
+    "value": 1800
+   }
+  },
+  {
+   "listing_reference_id": "130",
+   "property_reference_id": "45",
+   "address": "Czapelska 26/31, 04-081 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "04-081",
+   "room_name": "Room 6",
+   "size_sqm": 0,
+   "available_from": "2027-07-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-06-30"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2000,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2000
+   }
+  },
+  {
+   "listing_reference_id": "183",
+   "property_reference_id": "50",
+   "address": "Emili Plater 15, 05-820 Piastów",
+   "city": "Piastów",
+   "postal_code": " 05-820 ",
+   "room_name": "Cała nieruchomość",
+   "size_sqm": 0,
+   "available_from": "2027-01-21",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-01-20"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 3900,
+   "deposit": {
+    "currency": "PLN",
+    "value": 3900
+   }
+  },
+  {
+   "listing_reference_id": "35",
+   "property_reference_id": "10",
+   "address": "Emilii Plater 27/39, 00-688 Warszawa, Śródmieście",
+   "city": "Warszawa",
+   "postal_code": "00-688",
+   "room_name": "Room 1",
+   "size_sqm": 14,
+   "available_from": "2027-07-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-06-30"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2650,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2650
+   }
+  },
+  {
+   "listing_reference_id": "36",
+   "property_reference_id": "10",
+   "address": "Emilii Plater 27/39, 00-688 Warszawa, Śródmieście",
+   "city": "Warszawa",
+   "postal_code": "00-688",
+   "room_name": "Room 2",
+   "size_sqm": 14,
+   "available_from": "2027-07-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-06-30"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2650,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2650
+   }
+  },
+  {
+   "listing_reference_id": "234",
+   "property_reference_id": "83",
+   "address": "Giełdowa 4a/26, 01-211 Warszawa, Wola",
+   "city": "Warszawa",
+   "postal_code": "01-211",
+   "room_name": "Room 1",
+   "size_sqm": 18,
+   "available_from": "2027-02-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-01-31"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2700,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2700
+   }
+  },
+  {
+   "listing_reference_id": "235",
+   "property_reference_id": "83",
+   "address": "Giełdowa 4a/26, 01-211 Warszawa, Wola",
+   "city": "Warszawa",
+   "postal_code": "01-211",
+   "room_name": "Room 2",
+   "size_sqm": 12,
+   "available_from": "2027-02-16",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-15"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2500,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2500
+   }
+  },
+  {
+   "listing_reference_id": "62",
+   "property_reference_id": "20",
+   "address": "Grzybowska 5/216, 00-132 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "00-132",
+   "room_name": "Room 1",
+   "size_sqm": 0,
+   "available_from": "2027-02-17",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-16"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2300,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2300
+   }
+  },
+  {
+   "listing_reference_id": "63",
+   "property_reference_id": "20",
+   "address": "Grzybowska 5/216, 00-132 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "00-132",
+   "room_name": "Room 2",
+   "size_sqm": 0,
+   "available_from": "2027-02-17",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-16"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2100,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2100
+   }
+  },
+  {
+   "listing_reference_id": "64",
+   "property_reference_id": "20",
+   "address": "Grzybowska 5/216, 00-132 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "00-132",
+   "room_name": "Room 3",
+   "size_sqm": 0,
+   "available_from": "2027-02-16",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-15"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2500,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2500
+   }
+  },
+  {
+   "listing_reference_id": "37",
+   "property_reference_id": "7",
+   "address": "Grzybowska 6/10/202, 00-896 Warszawa, Śródmieście",
+   "city": "Warszawa",
+   "postal_code": "00-896",
+   "room_name": "Room 1",
+   "size_sqm": 15,
+   "available_from": "2027-02-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-01-31"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2600,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2600
+   }
+  },
+  {
+   "listing_reference_id": "38",
+   "property_reference_id": "7",
+   "address": "Grzybowska 6/10/202, 00-896 Warszawa, Śródmieście",
+   "city": "Warszawa",
+   "postal_code": "00-896",
+   "room_name": "Room 2",
+   "size_sqm": 10,
+   "available_from": "2027-02-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-01-31"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2500,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2500
+   }
+  },
+  {
+   "listing_reference_id": "192",
+   "property_reference_id": "66",
+   "address": "Grzybowska 85/40, 00-844 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "00-844",
+   "room_name": "Cała nieruchomość",
+   "size_sqm": 0,
+   "available_from": "2027-01-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2026-12-31"
+    },
+    {
+     "from": "2027-02-03",
+     "to": "2027-04-27"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 5800,
+   "deposit": {
+    "currency": "PLN",
+    "value": 5800
+   }
+  },
+  {
+   "listing_reference_id": "193",
+   "property_reference_id": "67",
+   "address": "Grzybowska 85/48, 00-844 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "00-844",
+   "room_name": "Cała nieruchomość",
+   "size_sqm": 0,
+   "available_from": "2026-12-07",
+   "blocked_periods": [
+    {
+     "from": "2026-12-15",
+     "to": "2027-01-28"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 5800,
+   "deposit": {
+    "currency": "PLN",
+    "value": 5800
+   }
+  },
+  {
+   "listing_reference_id": "103",
+   "property_reference_id": "36",
+   "address": "Grzybowska 9/114, 00-132 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "00-132",
+   "room_name": "Room 1",
+   "size_sqm": 8,
+   "available_from": "2027-03-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-28"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2300,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2300
+   }
+  },
+  {
+   "listing_reference_id": "104",
+   "property_reference_id": "36",
+   "address": "Grzybowska 9/114, 00-132 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "00-132",
+   "room_name": "Room 2",
+   "size_sqm": 0,
+   "available_from": "2027-02-18",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-17"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2100,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2100
+   }
+  },
+  {
+   "listing_reference_id": "105",
+   "property_reference_id": "36",
+   "address": "Grzybowska 9/114, 00-132 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "00-132",
+   "room_name": "Room 3",
+   "size_sqm": 12,
+   "available_from": "2027-06-29",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-06-28"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2500,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2500
+   }
+  },
+  {
+   "listing_reference_id": "122",
+   "property_reference_id": "43",
+   "address": "Grójecka 116/24, 02-367 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "02-367",
+   "room_name": "Room 1",
+   "size_sqm": 0,
+   "available_from": "2027-03-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-28"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2000,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2000
+   }
+  },
+  {
+   "listing_reference_id": "123",
+   "property_reference_id": "43",
+   "address": "Grójecka 116/24, 02-367 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "02-367",
+   "room_name": "Room 2",
+   "size_sqm": 0,
+   "available_from": "2027-03-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-28"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2000,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2000
+   }
+  },
+  {
+   "listing_reference_id": "124",
+   "property_reference_id": "43",
+   "address": "Grójecka 116/24, 02-367 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "02-367",
+   "room_name": "Room 3",
+   "size_sqm": 0,
+   "available_from": "2027-03-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-28"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2000,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2000
+   }
+  },
+  {
+   "listing_reference_id": "157",
+   "property_reference_id": "69",
+   "address": "Hoza 29/31/87, 00-527 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "00-527",
+   "room_name": "Room 1",
+   "size_sqm": 0,
+   "available_from": "2027-07-16",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-07-15"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2500,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2500
+   }
+  },
+  {
+   "listing_reference_id": "158",
+   "property_reference_id": "69",
+   "address": "Hoza 29/31/87, 00-527 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "00-527",
+   "room_name": "Room 2",
+   "size_sqm": 0,
+   "available_from": "2027-07-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-06-30"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2600,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2600
+   }
+  },
+  {
+   "listing_reference_id": "159",
+   "property_reference_id": "69",
+   "address": "Hoza 29/31/87, 00-527 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "00-527",
+   "room_name": "Room 3",
+   "size_sqm": 0,
+   "available_from": "2027-07-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-06-30"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2600,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2600
+   }
+  },
+  {
+   "listing_reference_id": "77",
+   "property_reference_id": "25",
+   "address": "Jana Olbrachta 17/44, 01-108 Warszawa, Wola",
+   "city": "Warszawa",
+   "postal_code": "01-108",
+   "room_name": "Całe mieszkanie",
+   "size_sqm": 15,
+   "available_from": "2027-03-04",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-03-03"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 4500,
+   "deposit": {
+    "currency": "PLN",
+    "value": 4500
+   }
+  },
+  {
+   "listing_reference_id": "218",
+   "property_reference_id": "75",
+   "address": "Jana Pawła II 36/156, Warszawa",
+   "city": "Warszawa",
+   "postal_code": null,
+   "room_name": "Pokój 1",
+   "size_sqm": 10,
+   "available_from": "2027-02-16",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-15"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2500,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2500
+   }
+  },
+  {
+   "listing_reference_id": "219",
+   "property_reference_id": "75",
+   "address": "Jana Pawła II 36/156, Warszawa",
+   "city": "Warszawa",
+   "postal_code": null,
+   "room_name": "Pokój 2",
+   "size_sqm": 10,
+   "available_from": "2027-02-16",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-15"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2500,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2500
+   }
+  },
+  {
+   "listing_reference_id": "220",
+   "property_reference_id": "75",
+   "address": "Jana Pawła II 36/156, Warszawa",
+   "city": "Warszawa",
+   "postal_code": null,
+   "room_name": "Pokój 3",
+   "size_sqm": 10,
+   "available_from": "2027-02-15",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-14"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2500,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2500
+   }
+  },
+  {
+   "listing_reference_id": "241",
+   "property_reference_id": "88",
+   "address": "Krochmalna 32a/25, 00-864 Warszawa, Wola",
+   "city": "Warszawa",
+   "postal_code": "00-864",
+   "room_name": "Room 1",
+   "size_sqm": 20,
+   "available_from": "2027-03-02",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-03-01"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2700,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2700
+   }
+  },
+  {
+   "listing_reference_id": "242",
+   "property_reference_id": "88",
+   "address": "Krochmalna 32a/25, 00-864 Warszawa, Wola",
+   "city": "Warszawa",
+   "postal_code": "00-864",
+   "room_name": "Room 2",
+   "size_sqm": 20,
+   "available_from": "2027-03-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-28"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2500,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2500
+   }
+  },
+  {
+   "listing_reference_id": "243",
+   "property_reference_id": "88",
+   "address": "Krochmalna 32a/25, 00-864 Warszawa, Wola",
+   "city": "Warszawa",
+   "postal_code": "00-864",
+   "room_name": "Room 3",
+   "size_sqm": 20,
+   "available_from": "2027-01-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2026-12-31"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2500,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2500
+   }
+  },
+  {
+   "listing_reference_id": "244",
+   "property_reference_id": "88",
+   "address": "Krochmalna 32a/25, 00-864 Warszawa, Wola",
+   "city": "Warszawa",
+   "postal_code": "00-864",
+   "room_name": "Room 4",
+   "size_sqm": 20,
+   "available_from": "2026-12-26",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2026-12-25"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2500,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2500
+   }
+  },
+  {
+   "listing_reference_id": "185",
+   "property_reference_id": "54",
+   "address": "Krucza 23/31/46, 00-526 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "00-526",
+   "room_name": "Cała nieruchomość",
+   "size_sqm": 0,
+   "available_from": "2027-03-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-28"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 4200,
+   "deposit": {
+    "currency": "PLN",
+    "value": 4200
+   }
+  },
+  {
+   "listing_reference_id": "28",
+   "property_reference_id": "6",
+   "address": "Mikołajczyka 19/8, 03-984 Warszawa, Praga-Południe",
+   "city": "Warszawa",
+   "postal_code": "03-984",
+   "room_name": "Room 1",
+   "size_sqm": 8,
+   "available_from": "2027-03-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-28"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 1600,
+   "deposit": {
+    "currency": "PLN",
+    "value": 1600
+   }
+  },
+  {
+   "listing_reference_id": "29",
+   "property_reference_id": "6",
+   "address": "Mikołajczyka 19/8, 03-984 Warszawa, Praga-Południe",
+   "city": "Warszawa",
+   "postal_code": "03-984",
+   "room_name": "Room 2",
+   "size_sqm": 9,
+   "available_from": "2027-03-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-28"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 1600,
+   "deposit": {
+    "currency": "PLN",
+    "value": 1600
+   }
+  },
+  {
+   "listing_reference_id": "30",
+   "property_reference_id": "6",
+   "address": "Mikołajczyka 19/8, 03-984 Warszawa, Praga-Południe",
+   "city": "Warszawa",
+   "postal_code": "03-984",
+   "room_name": "Room 3",
+   "size_sqm": 8,
+   "available_from": "2027-02-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-01-31"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 1550,
+   "deposit": {
+    "currency": "PLN",
+    "value": 1550
+   }
+  },
+  {
+   "listing_reference_id": "31",
+   "property_reference_id": "6",
+   "address": "Mikołajczyka 19/8, 03-984 Warszawa, Praga-Południe",
+   "city": "Warszawa",
+   "postal_code": "03-984",
+   "room_name": "Room 4",
+   "size_sqm": 8,
+   "available_from": "2027-03-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-28"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 1550,
+   "deposit": {
+    "currency": "PLN",
+    "value": 1550
+   }
+  },
+  {
+   "listing_reference_id": "32",
+   "property_reference_id": "6",
+   "address": "Mikołajczyka 19/8, 03-984 Warszawa, Praga-Południe",
+   "city": "Warszawa",
+   "postal_code": "03-984",
+   "room_name": "Room 5",
+   "size_sqm": 12,
+   "available_from": "2027-02-15",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-14"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 1800,
+   "deposit": {
+    "currency": "PLN",
+    "value": 1800
+   }
+  },
+  {
+   "listing_reference_id": "33",
+   "property_reference_id": "6",
+   "address": "Mikołajczyka 19/8, 03-984 Warszawa, Praga-Południe",
+   "city": "Warszawa",
+   "postal_code": "03-984",
+   "room_name": "Room 6",
+   "size_sqm": 8,
+   "available_from": "2027-02-16",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-15"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 1550,
+   "deposit": {
+    "currency": "PLN",
+    "value": 1550
+   }
+  },
+  {
+   "listing_reference_id": "34",
+   "property_reference_id": "6",
+   "address": "Mikołajczyka 19/8, 03-984 Warszawa, Praga-Południe",
+   "city": "Warszawa",
+   "postal_code": "03-984",
+   "room_name": "Room 7",
+   "size_sqm": 8,
+   "available_from": "2027-02-16",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-15"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 1550,
+   "deposit": {
+    "currency": "PLN",
+    "value": 1550
+   }
+  },
+  {
+   "listing_reference_id": "152",
+   "property_reference_id": "65",
+   "address": "Międzynarodowa 45/5, 03-922 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "03-922",
+   "room_name": "Całe mieszkanie",
+   "size_sqm": 0,
+   "available_from": "2026-12-07",
+   "blocked_periods": [
+    {
+     "from": "2026-12-19",
+     "to": "2027-01-23"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 5000,
+   "deposit": {
+    "currency": "PLN",
+    "value": 5000
+   }
+  },
+  {
+   "listing_reference_id": "89",
+   "property_reference_id": "30",
+   "address": "Międzynarodowa 60/13, 03-920 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "03-920",
+   "room_name": "Room 1",
+   "size_sqm": 10,
+   "available_from": "2027-03-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-28"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2000,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2000
+   }
+  },
+  {
+   "listing_reference_id": "90",
+   "property_reference_id": "30",
+   "address": "Międzynarodowa 60/13, 03-920 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "03-920",
+   "room_name": "Room 2",
+   "size_sqm": 15,
+   "available_from": "2027-02-16",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-15"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2500,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2500
+   }
+  },
+  {
+   "listing_reference_id": "91",
+   "property_reference_id": "30",
+   "address": "Międzynarodowa 60/13, 03-920 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "03-920",
+   "room_name": "Room 3",
+   "size_sqm": 8,
+   "available_from": "2027-02-16",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-15"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2000,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2000
+   }
+  },
+  {
+   "listing_reference_id": "55",
+   "property_reference_id": "17",
+   "address": "Ogrodowa 32/77, 00-896 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "00-896",
+   "room_name": "Room 1",
+   "size_sqm": 13.3,
+   "available_from": "2027-02-16",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-15"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2200,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2200
+   }
+  },
+  {
+   "listing_reference_id": "56",
+   "property_reference_id": "17",
+   "address": "Ogrodowa 32/77, 00-896 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "00-896",
+   "room_name": "Room 2",
+   "size_sqm": 9.12,
+   "available_from": "2027-01-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2026-12-31"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2200,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2200
+   }
+  },
+  {
+   "listing_reference_id": "57",
+   "property_reference_id": "17",
+   "address": "Ogrodowa 32/77, 00-896 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "00-896",
+   "room_name": "Room 3",
+   "size_sqm": 18.7,
+   "available_from": "2027-07-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-06-30"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2500,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2500
+   }
+  },
+  {
+   "listing_reference_id": "246",
+   "property_reference_id": "90",
+   "address": "Ogrodowa 43/26, 00-873 Warszawa, Wola",
+   "city": "Warszawa",
+   "postal_code": "00-873",
+   "room_name": "Room 1",
+   "size_sqm": 10,
+   "available_from": "2026-12-07",
+   "blocked_periods": [],
+   "currency_code": "PLN",
+   "rents": 2400,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2400
+   }
+  },
+  {
+   "listing_reference_id": "247",
+   "property_reference_id": "90",
+   "address": "Ogrodowa 43/26, 00-873 Warszawa, Wola",
+   "city": "Warszawa",
+   "postal_code": "00-873",
+   "room_name": "Room 2",
+   "size_sqm": 8220,
+   "available_from": "2026-12-07",
+   "blocked_periods": [],
+   "currency_code": "PLN",
+   "rents": 2200,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2200
+   }
+  },
+  {
+   "listing_reference_id": "248",
+   "property_reference_id": "90",
+   "address": "Ogrodowa 43/26, 00-873 Warszawa, Wola",
+   "city": "Warszawa",
+   "postal_code": "00-873",
+   "room_name": "Room 3",
+   "size_sqm": 8,
+   "available_from": "2026-12-07",
+   "blocked_periods": [],
+   "currency_code": "PLN",
+   "rents": 2300,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2300
+   }
+  },
+  {
+   "listing_reference_id": "92",
+   "property_reference_id": "32",
+   "address": "Ogrodowa 43/6, 00-112 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "00-112",
+   "room_name": "Room 1",
+   "size_sqm": 10,
+   "available_from": "2027-08-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-07-31"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2300,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2300
+   }
+  },
+  {
+   "listing_reference_id": "93",
+   "property_reference_id": "32",
+   "address": "Ogrodowa 43/6, 00-112 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "00-112",
+   "room_name": "Room 2",
+   "size_sqm": 8,
+   "available_from": "2027-02-16",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-15"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2000,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2000
+   }
+  },
+  {
+   "listing_reference_id": "94",
+   "property_reference_id": "32",
+   "address": "Ogrodowa 43/6, 00-112 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "00-112",
+   "room_name": "Room 3",
+   "size_sqm": 12,
+   "available_from": "2027-07-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-06-30"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2400,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2400
+   }
+  },
+  {
+   "listing_reference_id": "6",
+   "property_reference_id": "2",
+   "address": "Opaczewska 39/21, 02-372 Warszawa, Ochota",
+   "city": "Warszawa",
+   "postal_code": "02-372",
+   "room_name": "Room 1",
+   "size_sqm": 8,
+   "available_from": "2027-02-22",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-21"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 1800,
+   "deposit": {
+    "currency": "PLN",
+    "value": 1800
+   }
+  },
+  {
+   "listing_reference_id": "7",
+   "property_reference_id": "2",
+   "address": "Opaczewska 39/21, 02-372 Warszawa, Ochota",
+   "city": "Warszawa",
+   "postal_code": "02-372",
+   "room_name": "Room 2",
+   "size_sqm": 8,
+   "available_from": "2026-12-07",
+   "blocked_periods": [],
+   "currency_code": "PLN",
+   "rents": 1800,
+   "deposit": {
+    "currency": "PLN",
+    "value": 1800
+   }
+  },
+  {
+   "listing_reference_id": "8",
+   "property_reference_id": "2",
+   "address": "Opaczewska 39/21, 02-372 Warszawa, Ochota",
+   "city": "Warszawa",
+   "postal_code": "02-372",
+   "room_name": "Room 3",
+   "size_sqm": 8,
+   "available_from": "2026-12-21",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2026-12-20"
+    },
+    {
+     "from": "2027-01-23",
+     "to": "2027-05-02"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 1800,
+   "deposit": {
+    "currency": "PLN",
+    "value": 1800
+   }
+  },
+  {
+   "listing_reference_id": "9",
+   "property_reference_id": "2",
+   "address": "Opaczewska 39/21, 02-372 Warszawa, Ochota",
+   "city": "Warszawa",
+   "postal_code": "02-372",
+   "room_name": "Room 4",
+   "size_sqm": 8,
+   "available_from": "2027-01-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2026-12-31"
+    },
+    {
+     "from": "2027-02-27",
+     "to": "2027-08-01"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 1800,
+   "deposit": {
+    "currency": "PLN",
+    "value": 1800
+   }
+  },
+  {
+   "listing_reference_id": "10",
+   "property_reference_id": "2",
+   "address": "Opaczewska 39/21, 02-372 Warszawa, Ochota",
+   "city": "Warszawa",
+   "postal_code": "02-372",
+   "room_name": "Room 5",
+   "size_sqm": 8,
+   "available_from": "2027-09-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-08-31"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 1800,
+   "deposit": {
+    "currency": "PLN",
+    "value": 1800
+   }
+  },
+  {
+   "listing_reference_id": "11",
+   "property_reference_id": "2",
+   "address": "Opaczewska 39/21, 02-372 Warszawa, Ochota",
+   "city": "Warszawa",
+   "postal_code": "02-372",
+   "room_name": "Room 6",
+   "size_sqm": 8,
+   "available_from": "2026-12-18",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2026-12-17"
+    },
+    {
+     "from": "2027-01-25",
+     "to": "2027-04-30"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 1800,
+   "deposit": {
+    "currency": "PLN",
+    "value": 1800
+   }
+  },
+  {
+   "listing_reference_id": "134",
+   "property_reference_id": "53",
+   "address": "Pawińskiego 10/19, 02-116 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "02-116",
+   "room_name": "Room 1",
+   "size_sqm": 0,
+   "available_from": "2027-02-11",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-10"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2000,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2000
+   }
+  },
+  {
+   "listing_reference_id": "135",
+   "property_reference_id": "53",
+   "address": "Pawińskiego 10/19, 02-116 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "02-116",
+   "room_name": "Room 2",
+   "size_sqm": 0,
+   "available_from": "2027-02-16",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-15"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2000,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2000
+   }
+  },
+  {
+   "listing_reference_id": "136",
+   "property_reference_id": "53",
+   "address": "Pawińskiego 10/19, 02-116 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "02-116",
+   "room_name": "Room 3",
+   "size_sqm": 0,
+   "available_from": "2027-02-15",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-14"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2000,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2000
+   }
+  },
+  {
+   "listing_reference_id": "137",
+   "property_reference_id": "53",
+   "address": "Pawińskiego 10/19, 02-116 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "02-116",
+   "room_name": "Room 4",
+   "size_sqm": 0,
+   "available_from": "2027-02-16",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-15"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2000,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2000
+   }
+  },
+  {
+   "listing_reference_id": "223",
+   "property_reference_id": "78",
+   "address": "Pańska 61/53, 00-830 Warszawa, Wola",
+   "city": "Warszawa",
+   "postal_code": "00-830",
+   "room_name": "Room 1",
+   "size_sqm": 12,
+   "available_from": "2027-07-16",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-07-15"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2600,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2600
+   }
+  },
+  {
+   "listing_reference_id": "224",
+   "property_reference_id": "78",
+   "address": "Pańska 61/53, 00-830 Warszawa, Wola",
+   "city": "Warszawa",
+   "postal_code": "00-830",
+   "room_name": "Room 2",
+   "size_sqm": 10,
+   "available_from": "2027-03-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-28"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2400,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2400
+   }
+  },
+  {
+   "listing_reference_id": "113",
+   "property_reference_id": "38",
+   "address": "Pereca 13/19/1415, 00-849 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "00-849",
+   "room_name": "Room 1",
+   "size_sqm": 0,
+   "available_from": "2027-07-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-06-30"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2500,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2500
+   }
+  },
+  {
+   "listing_reference_id": "114",
+   "property_reference_id": "38",
+   "address": "Pereca 13/19/1415, 00-849 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "00-849",
+   "room_name": "Room 2",
+   "size_sqm": 0,
+   "available_from": "2027-02-16",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-15"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2200,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2200
+   }
+  },
+  {
+   "listing_reference_id": "115",
+   "property_reference_id": "38",
+   "address": "Pereca 13/19/1415, 00-849 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "00-849",
+   "room_name": "Room 3",
+   "size_sqm": 0,
+   "available_from": "2027-02-17",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-16"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2200,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2200
+   }
+  },
+  {
+   "listing_reference_id": "41",
+   "property_reference_id": "11",
+   "address": "Pereca 13/19/1501, 00-849 Warszawa, Wola",
+   "city": "Warszawa",
+   "postal_code": "00-849",
+   "room_name": "Room 1",
+   "size_sqm": 12,
+   "available_from": "2027-01-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2026-12-31"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2100,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2100
+   }
+  },
+  {
+   "listing_reference_id": "42",
+   "property_reference_id": "11",
+   "address": "Pereca 13/19/1501, 00-849 Warszawa, Wola",
+   "city": "Warszawa",
+   "postal_code": "00-849",
+   "room_name": "Room 2",
+   "size_sqm": 12,
+   "available_from": "2027-07-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-06-30"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2100,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2100
+   }
+  },
+  {
+   "listing_reference_id": "43",
+   "property_reference_id": "11",
+   "address": "Pereca 13/19/1501, 00-849 Warszawa, Wola",
+   "city": "Warszawa",
+   "postal_code": "00-849",
+   "room_name": "Room 3",
+   "size_sqm": 18,
+   "available_from": "2026-12-31",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2026-12-30"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2500,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2500
+   }
+  },
+  {
+   "listing_reference_id": "99",
+   "property_reference_id": "33",
+   "address": "Plac na Rozdrożu 3/4, 00-584 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "00-584",
+   "room_name": "Room 1",
+   "size_sqm": 10,
+   "available_from": "2027-08-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-07-31"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2200,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2200
+   }
+  },
+  {
+   "listing_reference_id": "100",
+   "property_reference_id": "33",
+   "address": "Plac na Rozdrożu 3/4, 00-584 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "00-584",
+   "room_name": "Room 2",
+   "size_sqm": 8,
+   "available_from": "2027-02-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-01-31"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2000,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2000
+   }
+  },
+  {
+   "listing_reference_id": "101",
+   "property_reference_id": "33",
+   "address": "Plac na Rozdrożu 3/4, 00-584 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "00-584",
+   "room_name": "Room 3",
+   "size_sqm": 10,
+   "available_from": "2027-02-14",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-13"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2200,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2200
+   }
+  },
+  {
+   "listing_reference_id": "102",
+   "property_reference_id": "33",
+   "address": "Plac na Rozdrożu 3/4, 00-584 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "00-584",
+   "room_name": "Room 4",
+   "size_sqm": 15,
+   "available_from": "2027-07-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-06-30"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2400,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2400
+   }
+  },
+  {
+   "listing_reference_id": "148",
+   "property_reference_id": "62",
+   "address": "Prosta 2/14/151, 00-850 Warszawa, Wola",
+   "city": "Warszawa",
+   "postal_code": "00-850",
+   "room_name": "Room 1",
+   "size_sqm": 0,
+   "available_from": "2027-09-16",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-09-15"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2100,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2100
+   }
+  },
+  {
+   "listing_reference_id": "149",
+   "property_reference_id": "62",
+   "address": "Prosta 2/14/151, 00-850 Warszawa, Wola",
+   "city": "Warszawa",
+   "postal_code": "00-850",
+   "room_name": "Room 2",
+   "size_sqm": 0,
+   "available_from": "2027-02-16",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-15"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2100,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2100
+   }
+  },
+  {
+   "listing_reference_id": "150",
+   "property_reference_id": "62",
+   "address": "Prosta 2/14/151, 00-850 Warszawa, Wola",
+   "city": "Warszawa",
+   "postal_code": "00-850",
+   "room_name": "Room 3",
+   "size_sqm": 0,
+   "available_from": "2027-02-16",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-15"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2000,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2000
+   }
+  },
+  {
+   "listing_reference_id": "151",
+   "property_reference_id": "62",
+   "address": "Prosta 2/14/151, 00-850 Warszawa, Wola",
+   "city": "Warszawa",
+   "postal_code": "00-850",
+   "room_name": "Room 4",
+   "size_sqm": 0,
+   "available_from": "2027-02-16",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-15"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2600,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2600
+   }
+  },
+  {
+   "listing_reference_id": "68",
+   "property_reference_id": "21",
+   "address": "Prosta 2/14/62, 00-850 Warszawa, Wola",
+   "city": "Warszawa",
+   "postal_code": "00-850",
+   "room_name": "Room 1",
+   "size_sqm": 10,
+   "available_from": "2027-02-16",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-15"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2300,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2300
+   }
+  },
+  {
+   "listing_reference_id": "69",
+   "property_reference_id": "21",
+   "address": "Prosta 2/14/62, 00-850 Warszawa, Wola",
+   "city": "Warszawa",
+   "postal_code": "00-850",
+   "room_name": "Room 2",
+   "size_sqm": 8,
+   "available_from": "2027-02-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-01-31"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2200,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2200
+   }
+  },
+  {
+   "listing_reference_id": "70",
+   "property_reference_id": "21",
+   "address": "Prosta 2/14/62, 00-850 Warszawa, Wola",
+   "city": "Warszawa",
+   "postal_code": "00-850",
+   "room_name": "Room 3",
+   "size_sqm": 15,
+   "available_from": "2027-03-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-28"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2500,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2500
+   }
+  },
+  {
+   "listing_reference_id": "71",
+   "property_reference_id": "22",
+   "address": "Puszczyka 3/1, 02-785 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "02-785",
+   "room_name": "ROOM 1",
+   "size_sqm": 0,
+   "available_from": "2027-02-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-01-31"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 1900,
+   "deposit": {
+    "currency": "PLN",
+    "value": 1900
+   }
+  },
+  {
+   "listing_reference_id": "72",
+   "property_reference_id": "22",
+   "address": "Puszczyka 3/1, 02-785 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "02-785",
+   "room_name": "ROOM 2",
+   "size_sqm": 0,
+   "available_from": "2027-01-02",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-01-01"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2300,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2300
+   }
+  },
+  {
+   "listing_reference_id": "73",
+   "property_reference_id": "22",
+   "address": "Puszczyka 3/1, 02-785 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "02-785",
+   "room_name": "ROOM 3",
+   "size_sqm": 0,
+   "available_from": "2027-02-15",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-14"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 1900,
+   "deposit": {
+    "currency": "PLN",
+    "value": 1900
+   }
+  },
+  {
+   "listing_reference_id": "116",
+   "property_reference_id": "52",
+   "address": "Puławska 31/10, 02-508 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "02-508",
+   "room_name": "Room 1",
+   "size_sqm": 0,
+   "available_from": "2027-02-16",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-15"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 1900,
+   "deposit": {
+    "currency": "PLN",
+    "value": 1900
+   }
+  },
+  {
+   "listing_reference_id": "117",
+   "property_reference_id": "52",
+   "address": "Puławska 31/10, 02-508 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "02-508",
+   "room_name": "Room 2",
+   "size_sqm": 0,
+   "available_from": "2027-02-14",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-13"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 1900,
+   "deposit": {
+    "currency": "PLN",
+    "value": 1900
+   }
+  },
+  {
+   "listing_reference_id": "118",
+   "property_reference_id": "52",
+   "address": "Puławska 31/10, 02-508 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "02-508",
+   "room_name": "Room 3",
+   "size_sqm": 0,
+   "available_from": "2027-07-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-06-30"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2300,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2300
+   }
+  },
+  {
+   "listing_reference_id": "119",
+   "property_reference_id": "52",
+   "address": "Puławska 31/10, 02-508 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "02-508",
+   "room_name": "Room 4",
+   "size_sqm": 0,
+   "available_from": "2027-03-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-28"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 1900,
+   "deposit": {
+    "currency": "PLN",
+    "value": 1900
+   }
+  },
+  {
+   "listing_reference_id": "236",
+   "property_reference_id": "84",
+   "address": "Raabego 7/8, 02-793 Warszawa, Ursynów",
+   "city": "Warszawa",
+   "postal_code": "02-793",
+   "room_name": "Room 1",
+   "size_sqm": 15,
+   "available_from": "2026-12-07",
+   "blocked_periods": [],
+   "currency_code": "PLN",
+   "rents": 2500,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2500
+   }
+  },
+  {
+   "listing_reference_id": "237",
+   "property_reference_id": "84",
+   "address": "Raabego 7/8, 02-793 Warszawa, Ursynów",
+   "city": "Warszawa",
+   "postal_code": "02-793",
+   "room_name": "Room 2",
+   "size_sqm": 10,
+   "available_from": "2026-12-16",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2026-12-15"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2300,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2300
+   }
+  },
+  {
+   "listing_reference_id": "17",
+   "property_reference_id": "4",
+   "address": "Rechniewskiego 3/3, 03-980 Warszawa, Praga-Południe",
+   "city": "Warszawa",
+   "postal_code": "03-980",
+   "room_name": "Room 1",
+   "size_sqm": 6.5,
+   "available_from": "2026-12-28",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2026-12-27"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 1550,
+   "deposit": {
+    "currency": "PLN",
+    "value": 1550
+   }
+  },
+  {
+   "listing_reference_id": "18",
+   "property_reference_id": "4",
+   "address": "Rechniewskiego 3/3, 03-980 Warszawa, Praga-Południe",
+   "city": "Warszawa",
+   "postal_code": "03-980",
+   "room_name": "Room 2",
+   "size_sqm": 6.5,
+   "available_from": "2026-12-07",
+   "blocked_periods": [],
+   "currency_code": "PLN",
+   "rents": 1550,
+   "deposit": {
+    "currency": "PLN",
+    "value": 1550
+   }
+  },
+  {
+   "listing_reference_id": "19",
+   "property_reference_id": "4",
+   "address": "Rechniewskiego 3/3, 03-980 Warszawa, Praga-Południe",
+   "city": "Warszawa",
+   "postal_code": "03-980",
+   "room_name": "Room 3",
+   "size_sqm": 9,
+   "available_from": "2026-12-09",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2026-12-08"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 1600,
+   "deposit": {
+    "currency": "PLN",
+    "value": 1600
+   }
+  },
+  {
+   "listing_reference_id": "20",
+   "property_reference_id": "4",
+   "address": "Rechniewskiego 3/3, 03-980 Warszawa, Praga-Południe",
+   "city": "Warszawa",
+   "postal_code": "03-980",
+   "room_name": "Room 4",
+   "size_sqm": 9,
+   "available_from": "2026-12-07",
+   "blocked_periods": [],
+   "currency_code": "PLN",
+   "rents": 1600,
+   "deposit": {
+    "currency": "PLN",
+    "value": 1600
+   }
+  },
+  {
+   "listing_reference_id": "21",
+   "property_reference_id": "4",
+   "address": "Rechniewskiego 3/3, 03-980 Warszawa, Praga-Południe",
+   "city": "Warszawa",
+   "postal_code": "03-980",
+   "room_name": "Room 5",
+   "size_sqm": 12,
+   "available_from": "2026-12-14",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2026-12-13"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 1800,
+   "deposit": {
+    "currency": "PLN",
+    "value": 1800
+   }
+  },
+  {
+   "listing_reference_id": "22",
+   "property_reference_id": "4",
+   "address": "Rechniewskiego 3/3, 03-980 Warszawa, Praga-Południe",
+   "city": "Warszawa",
+   "postal_code": "03-980",
+   "room_name": "Room 6",
+   "size_sqm": 6.5,
+   "available_from": "2026-12-07",
+   "blocked_periods": [],
+   "currency_code": "PLN",
+   "rents": 1550,
+   "deposit": {
+    "currency": "PLN",
+    "value": 1550
+   }
+  },
+  {
+   "listing_reference_id": "181",
+   "property_reference_id": "48",
+   "address": "Sempołowskiej 3/35, 00-578 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "00-578",
+   "room_name": "Cała nieruchomość",
+   "size_sqm": 0,
+   "available_from": "2027-02-16",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-15"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 5200,
+   "deposit": {
+    "currency": "PLN",
+    "value": 5200
+   }
+  },
+  {
+   "listing_reference_id": "249",
+   "property_reference_id": "86",
+   "address": "Sierpińskiego 1A/230, 02-122 Warszawa, Ochota",
+   "city": "Warszawa",
+   "postal_code": "02-122",
+   "room_name": "Całe mieszkanie",
+   "size_sqm": 50,
+   "available_from": "2027-01-11",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-01-10"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 4200,
+   "deposit": {
+    "currency": "PLN",
+    "value": 4200
+   }
+  },
+  {
+   "listing_reference_id": "65",
+   "property_reference_id": "19",
+   "address": "Skwer Wyszyńskiego 4/10, 01-015 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "01-015",
+   "room_name": "Room 1",
+   "size_sqm": 0,
+   "available_from": "2027-02-17",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-16"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2200,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2200
+   }
+  },
+  {
+   "listing_reference_id": "66",
+   "property_reference_id": "19",
+   "address": "Skwer Wyszyńskiego 4/10, 01-015 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "01-015",
+   "room_name": "Room 2",
+   "size_sqm": 0,
+   "available_from": "2026-12-18",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2026-12-17"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2500,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2500
+   }
+  },
+  {
+   "listing_reference_id": "67",
+   "property_reference_id": "19",
+   "address": "Skwer Wyszyńskiego 4/10, 01-015 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "01-015",
+   "room_name": "Room 3",
+   "size_sqm": 0,
+   "available_from": "2027-02-17",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-16"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2000,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2000
+   }
+  },
+  {
+   "listing_reference_id": "221",
+   "property_reference_id": "77",
+   "address": "Stefana Batorego 33/77, 02-591 Warszawa, Mokotów",
+   "city": "Warszawa",
+   "postal_code": "02-591",
+   "room_name": "Room 1",
+   "size_sqm": 50,
+   "available_from": "2027-02-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-01-31"
+    },
+    {
+     "from": "2027-02-16",
+     "to": "2027-06-30"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2400,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2400
+   }
+  },
+  {
+   "listing_reference_id": "222",
+   "property_reference_id": "77",
+   "address": "Stefana Batorego 33/77, 02-591 Warszawa, Mokotów",
+   "city": "Warszawa",
+   "postal_code": "02-591",
+   "room_name": "Room 2",
+   "size_sqm": 15,
+   "available_from": "2027-07-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-06-30"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2400,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2400
+   }
+  },
+  {
+   "listing_reference_id": "180",
+   "property_reference_id": "47",
+   "address": "Strumykowa 14 a/19, 03-138 Warszawa, Białołęka",
+   "city": "Warszawa",
+   "postal_code": "03-138",
+   "room_name": "Cała nieruchomość",
+   "size_sqm": 0,
+   "available_from": "2026-12-11",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2026-12-10"
+    },
+    {
+     "from": "2026-12-12",
+     "to": "2027-06-11"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 5500,
+   "deposit": {
+    "currency": "PLN",
+    "value": 5500
+   }
+  },
+  {
+   "listing_reference_id": "79",
+   "property_reference_id": "26",
+   "address": "Szlak 53/7, 31-153 Krakow",
+   "city": "Krakow",
+   "postal_code": "31-153",
+   "room_name": "Room 2",
+   "size_sqm": 15,
+   "available_from": "2027-02-23",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-22"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2300,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2300
+   }
+  },
+  {
+   "listing_reference_id": "80",
+   "property_reference_id": "26",
+   "address": "Szlak 53/7, 31-153 Krakow",
+   "city": "Krakow",
+   "postal_code": "31-153",
+   "room_name": "Room 3",
+   "size_sqm": 10,
+   "available_from": "2027-07-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-06-30"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2300,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2300
+   }
+  },
+  {
+   "listing_reference_id": "169",
+   "property_reference_id": "26",
+   "address": "Szlak 53/7, 31-153 Krakow",
+   "city": "Krakow",
+   "postal_code": "31-153",
+   "room_name": "Room 4",
+   "size_sqm": 15,
+   "available_from": "2027-07-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-06-30"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2000,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2000
+   }
+  },
+  {
+   "listing_reference_id": "23",
+   "property_reference_id": "5",
+   "address": "Tamka 14/9, 00-349 Warszawa, Śródmieście",
+   "city": "Warszawa",
+   "postal_code": "00-349",
+   "room_name": "Room 1",
+   "size_sqm": 9,
+   "available_from": "2027-03-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-28"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2100,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2100
+   }
+  },
+  {
+   "listing_reference_id": "24",
+   "property_reference_id": "5",
+   "address": "Tamka 14/9, 00-349 Warszawa, Śródmieście",
+   "city": "Warszawa",
+   "postal_code": "00-349",
+   "room_name": "Room 2",
+   "size_sqm": 9,
+   "available_from": "2027-03-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-28"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2000,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2000
+   }
+  },
+  {
+   "listing_reference_id": "25",
+   "property_reference_id": "5",
+   "address": "Tamka 14/9, 00-349 Warszawa, Śródmieście",
+   "city": "Warszawa",
+   "postal_code": "00-349",
+   "room_name": "Room 3",
+   "size_sqm": 9,
+   "available_from": "2027-02-16",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-15"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2000,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2000
+   }
+  },
+  {
+   "listing_reference_id": "26",
+   "property_reference_id": "5",
+   "address": "Tamka 14/9, 00-349 Warszawa, Śródmieście",
+   "city": "Warszawa",
+   "postal_code": "00-349",
+   "room_name": "Room 4",
+   "size_sqm": 8,
+   "available_from": "2027-02-16",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-15"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2100,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2100
+   }
+  },
+  {
+   "listing_reference_id": "27",
+   "property_reference_id": "5",
+   "address": "Tamka 14/9, 00-349 Warszawa, Śródmieście",
+   "city": "Warszawa",
+   "postal_code": "00-349",
+   "room_name": "Room 5",
+   "size_sqm": 9,
+   "available_from": "2027-02-16",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-15"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2100,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2100
+   }
+  },
+  {
+   "listing_reference_id": "190",
+   "property_reference_id": "63",
+   "address": "Teodorowicza 8/113, 02-972 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "02-972",
+   "room_name": "Cała nieruchomość",
+   "size_sqm": 0,
+   "available_from": "2026-12-20",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2026-12-19"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 11000,
+   "deposit": {
+    "currency": "PLN",
+    "value": 11000
+   }
+  },
+  {
+   "listing_reference_id": "179",
+   "property_reference_id": "46",
+   "address": "Trojdena 5/41, 02-109 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "02-109",
+   "room_name": "Cała nieruchomość",
+   "size_sqm": 0,
+   "available_from": "2027-07-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-06-30"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 4500,
+   "deposit": {
+    "currency": "PLN",
+    "value": 4500
+   }
+  },
+  {
+   "listing_reference_id": "120",
+   "property_reference_id": "37",
+   "address": "Twarda 38/40/3, 00-824 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "00-824",
+   "room_name": "Room 1",
+   "size_sqm": 0,
+   "available_from": "2027-02-16",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-15"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2600,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2600
+   }
+  },
+  {
+   "listing_reference_id": "121",
+   "property_reference_id": "37",
+   "address": "Twarda 38/40/3, 00-824 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "00-824",
+   "room_name": "Room 2",
+   "size_sqm": 0,
+   "available_from": "2027-02-16",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-15"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2600,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2600
+   }
+  },
+  {
+   "listing_reference_id": "58",
+   "property_reference_id": "18",
+   "address": "Walicow 20/1202, 00-851 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "00-851",
+   "room_name": "Room 1",
+   "size_sqm": 20,
+   "available_from": "2026-12-07",
+   "blocked_periods": [
+    {
+     "from": "2027-01-23",
+     "to": "2027-02-23"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2250,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2250
+   }
+  },
+  {
+   "listing_reference_id": "59",
+   "property_reference_id": "18",
+   "address": "Walicow 20/1202, 00-851 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "00-851",
+   "room_name": "Room 2",
+   "size_sqm": 6,
+   "available_from": "2027-02-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-01-31"
+    },
+    {
+     "from": "2027-02-21",
+     "to": "2027-07-11"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 1950,
+   "deposit": {
+    "currency": "PLN",
+    "value": 1950
+   }
+  },
+  {
+   "listing_reference_id": "60",
+   "property_reference_id": "18",
+   "address": "Walicow 20/1202, 00-851 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "00-851",
+   "room_name": "Room 3",
+   "size_sqm": 8,
+   "available_from": "2026-12-22",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2026-12-21"
+    },
+    {
+     "from": "2027-01-03",
+     "to": "2027-02-27"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2000,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2000
+   }
+  },
+  {
+   "listing_reference_id": "61",
+   "property_reference_id": "18",
+   "address": "Walicow 20/1202, 00-851 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "00-851",
+   "room_name": "Room 4",
+   "size_sqm": 8,
+   "available_from": "2027-02-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-01-31"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2000,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2000
+   }
+  },
+  {
+   "listing_reference_id": "44",
+   "property_reference_id": "12",
+   "address": "Waliców 20/1520, 00-851 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "00-851",
+   "room_name": "Room 1",
+   "size_sqm": 8,
+   "available_from": "2027-02-16",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-15"
+    },
+    {
+     "from": "2027-02-23",
+     "to": "2027-06-30"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2200,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2200
+   }
+  },
+  {
+   "listing_reference_id": "45",
+   "property_reference_id": "12",
+   "address": "Waliców 20/1520, 00-851 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "00-851",
+   "room_name": "Room 2",
+   "size_sqm": 10,
+   "available_from": "2027-02-16",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-15"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2200,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2200
+   }
+  },
+  {
+   "listing_reference_id": "46",
+   "property_reference_id": "12",
+   "address": "Waliców 20/1520, 00-851 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "00-851",
+   "room_name": "Room 3",
+   "size_sqm": 15,
+   "available_from": "2027-03-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-28"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2500,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2500
+   }
+  },
+  {
+   "listing_reference_id": "166",
+   "property_reference_id": "72",
+   "address": "Wilcza 70/9, 00-679 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "00-679",
+   "room_name": "Room 1",
+   "size_sqm": 0,
+   "available_from": "2027-07-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-06-30"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2500,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2500
+   }
+  },
+  {
+   "listing_reference_id": "167",
+   "property_reference_id": "72",
+   "address": "Wilcza 70/9, 00-679 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "00-679",
+   "room_name": "Room 2",
+   "size_sqm": 0,
+   "available_from": "2027-07-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-06-30"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2600,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2600
+   }
+  },
+  {
+   "listing_reference_id": "168",
+   "property_reference_id": "72",
+   "address": "Wilcza 70/9, 00-679 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "00-679",
+   "room_name": "Room 3",
+   "size_sqm": 0,
+   "available_from": "2027-07-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-06-30"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2400,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2400
+   }
+  },
+  {
+   "listing_reference_id": "153",
+   "property_reference_id": "68",
+   "address": "Wynalazek 2a/7, 02-677 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "02-677",
+   "room_name": "Room 1",
+   "size_sqm": 0,
+   "available_from": "2027-02-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-01-31"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2500,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2500
+   }
+  },
+  {
+   "listing_reference_id": "154",
+   "property_reference_id": "68",
+   "address": "Wynalazek 2a/7, 02-677 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "02-677",
+   "room_name": "Room 2",
+   "size_sqm": 0,
+   "available_from": "2027-02-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-01-31"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2500,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2500
+   }
+  },
+  {
+   "listing_reference_id": "227",
+   "property_reference_id": "68",
+   "address": "Wynalazek 2a/7, 02-677 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "02-677",
+   "room_name": "Room 3",
+   "size_sqm": 16,
+   "available_from": "2027-02-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-01-31"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2500,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2500
+   }
+  },
+  {
+   "listing_reference_id": "191",
+   "property_reference_id": "64",
+   "address": "Włodarzewska 67/8, 02-384 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "02-384",
+   "room_name": "Cała nieruchomość",
+   "size_sqm": 0,
+   "available_from": "2026-12-07",
+   "blocked_periods": [],
+   "currency_code": "PLN",
+   "rents": 4600,
+   "deposit": {
+    "currency": "PLN",
+    "value": 4600
+   }
+  },
+  {
+   "listing_reference_id": "230",
+   "property_reference_id": "64",
+   "address": "Włodarzewska 67/8, 02-384 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "02-384",
+   "room_name": "Room 1",
+   "size_sqm": 16,
+   "available_from": "2027-02-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-01-31"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2400,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2400
+   }
+  },
+  {
+   "listing_reference_id": "231",
+   "property_reference_id": "64",
+   "address": "Włodarzewska 67/8, 02-384 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "02-384",
+   "room_name": "Room 2",
+   "size_sqm": 18,
+   "available_from": "2027-05-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-04-30"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2000,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2000
+   }
+  },
+  {
+   "listing_reference_id": "188",
+   "property_reference_id": "58",
+   "address": "Zgoda 12/200, 00-012 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "00-012",
+   "room_name": "Cała nieruchomość",
+   "size_sqm": 0,
+   "available_from": "2027-02-08",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-07"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 3400,
+   "deposit": {
+    "currency": "PLN",
+    "value": 3400
+   }
+  },
+  {
+   "listing_reference_id": "201",
+   "property_reference_id": "13",
+   "address": "Zgoda 12/54, 00-012 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "00-012",
+   "room_name": "Room 1",
+   "size_sqm": 10,
+   "available_from": "2027-07-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-06-30"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2700,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2700
+   }
+  },
+  {
+   "listing_reference_id": "48",
+   "property_reference_id": "13",
+   "address": "Zgoda 12/54, 00-012 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "00-012",
+   "room_name": "Room 2",
+   "size_sqm": 15,
+   "available_from": "2027-07-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-06-30"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2700,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2700
+   }
+  },
+  {
+   "listing_reference_id": "173",
+   "property_reference_id": "27",
+   "address": "Zgoda 13/12, 00-012 Warszawa, Śródmieście",
+   "city": "Warszawa",
+   "postal_code": "00-012",
+   "room_name": "Cała nieruchomość",
+   "size_sqm": 0,
+   "available_from": "2027-07-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-06-30"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 4200,
+   "deposit": {
+    "currency": "PLN",
+    "value": 4200
+   }
+  },
+  {
+   "listing_reference_id": "175",
+   "property_reference_id": "35",
+   "address": "Złota 11/56, 00-019 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "00-019",
+   "room_name": "Cała nieruchomość",
+   "size_sqm": 0,
+   "available_from": "2027-02-28",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-27"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 4200,
+   "deposit": {
+    "currency": "PLN",
+    "value": 4200
+   }
+  },
+  {
+   "listing_reference_id": "138",
+   "property_reference_id": "59",
+   "address": "Śliska 10/45, 00-127 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "00-127",
+   "room_name": "Room 1",
+   "size_sqm": 0,
+   "available_from": "2027-02-16",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-15"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2600,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2600
+   }
+  },
+  {
+   "listing_reference_id": "139",
+   "property_reference_id": "59",
+   "address": "Śliska 10/45, 00-127 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "00-127",
+   "room_name": "Room 2",
+   "size_sqm": 0,
+   "available_from": "2027-02-16",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-15"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2600,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2600
+   }
+  },
+  {
+   "listing_reference_id": "232",
+   "property_reference_id": "82",
+   "address": "Żelazna 16/148, 00-802 Warszawa, Wola",
+   "city": "Warszawa",
+   "postal_code": "00-802",
+   "room_name": "Room 1",
+   "size_sqm": 12,
+   "available_from": "2027-02-16",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-15"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2700,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2700
+   }
+  },
+  {
+   "listing_reference_id": "233",
+   "property_reference_id": "82",
+   "address": "Żelazna 16/148, 00-802 Warszawa, Wola",
+   "city": "Warszawa",
+   "postal_code": "00-802",
+   "room_name": "Room 2",
+   "size_sqm": 12,
+   "available_from": "2027-02-16",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-15"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2700,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2700
+   }
+  },
+  {
+   "listing_reference_id": "160",
+   "property_reference_id": "70",
+   "address": "Żelazna 76/14, 00-894 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "00-894",
+   "room_name": "Room 1",
+   "size_sqm": 0,
+   "available_from": "2027-02-16",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-15"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2200,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2200
+   }
+  },
+  {
+   "listing_reference_id": "161",
+   "property_reference_id": "70",
+   "address": "Żelazna 76/14, 00-894 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "00-894",
+   "room_name": "Room 2",
+   "size_sqm": 0,
+   "available_from": "2027-02-16",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-02-15"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2200,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2200
+   }
+  },
+  {
+   "listing_reference_id": "162",
+   "property_reference_id": "70",
+   "address": "Żelazna 76/14, 00-894 Warszawa",
+   "city": "Warszawa",
+   "postal_code": "00-894",
+   "room_name": "Room 3",
+   "size_sqm": 0,
+   "available_from": "2027-07-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-06-30"
+    }
+   ],
+   "currency_code": "PLN",
+   "rents": 2600,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2600
+   }
+  }
+ ]
+}
