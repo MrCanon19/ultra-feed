@@ -2,7 +2,7 @@
  "provider": "Ultra Rooms",
  "source": "SON (System Obsługi Najmu)",
  "integration_type": "availabilities_and_price",
- "updated_at": "2026-12-07T09:02:38+00:00",
+ "updated_at": "2026-12-07T10:14:02+00:00",
  "listings": [
   {
    "listing_reference_id": "182",
@@ -11,7 +11,7 @@
    "city": "Warszawa",
    "postal_code": "02-797",
    "room_name": "Cała nieruchomość",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2026-12-07",
    "blocked_periods": [],
    "currency_code": "PLN",
@@ -28,7 +28,7 @@
    "city": "Warszawa",
    "postal_code": "02-577",
    "room_name": "Room 1",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2027-03-01",
    "blocked_periods": [
     {
@@ -50,7 +50,7 @@
    "city": "Warszawa",
    "postal_code": "02-577",
    "room_name": "Room 2",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2027-03-01",
    "blocked_periods": [
     {
@@ -72,7 +72,7 @@
    "city": "Warszawa",
    "postal_code": "02-577",
    "room_name": "Room 3",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2027-07-01",
    "blocked_periods": [
     {
@@ -265,7 +265,7 @@
    "city": "Warszawa",
    "postal_code": "00-877",
    "room_name": "Room 1",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2027-02-16",
    "blocked_periods": [
     {
@@ -287,7 +287,7 @@
    "city": "Warszawa",
    "postal_code": "00-877",
    "room_name": "Room 2",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2027-02-16",
    "blocked_periods": [
     {
@@ -309,7 +309,7 @@
    "city": "Warszawa",
    "postal_code": "00-877",
    "room_name": "Room 3",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2027-03-01",
    "blocked_periods": [
     {
@@ -331,7 +331,7 @@
    "city": "Warszawa",
    "postal_code": "00-877",
    "room_name": "Room 4",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2027-02-16",
    "blocked_periods": [
     {
@@ -529,7 +529,7 @@
    "city": "Warszawa",
    "postal_code": "02-591",
    "room_name": "Cała nieruchomość",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2026-12-07",
    "blocked_periods": [],
    "currency_code": "PLN",
@@ -546,7 +546,7 @@
    "city": "Warszawa",
    "postal_code": "02-758",
    "room_name": "Cała nieruchomość",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2026-12-21",
    "blocked_periods": [
     {
@@ -700,7 +700,7 @@
    "city": "Warszawa",
    "postal_code": "00-891",
    "room_name": "Cała nieruchomość",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2027-01-03",
    "blocked_periods": [
     {
@@ -722,7 +722,7 @@
    "city": "Warszawa",
    "postal_code": "00-891",
    "room_name": "Room 1",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2027-07-01",
    "blocked_periods": [
     {
@@ -744,7 +744,7 @@
    "city": "Warszawa",
    "postal_code": "00-891",
    "room_name": "Room 2",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2027-07-01",
    "blocked_periods": [
     {
@@ -766,7 +766,7 @@
    "city": "Warszawa",
    "postal_code": "00-891",
    "room_name": "Room 3",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2027-07-01",
    "blocked_periods": [
     {
@@ -854,7 +854,7 @@
    "city": "Warszawa",
    "postal_code": "04-081",
    "room_name": "Room 1",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2027-02-15",
    "blocked_periods": [
     {
@@ -876,7 +876,7 @@
    "city": "Warszawa",
    "postal_code": "04-081",
    "room_name": "Room 2",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2027-02-01",
    "blocked_periods": [
     {
@@ -898,7 +898,7 @@
    "city": "Warszawa",
    "postal_code": "04-081",
    "room_name": "Room 3",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2027-08-01",
    "blocked_periods": [
     {
@@ -920,7 +920,7 @@
    "city": "Warszawa",
    "postal_code": "04-081",
    "room_name": "Room 4",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2027-03-01",
    "blocked_periods": [
     {
@@ -942,7 +942,7 @@
    "city": "Warszawa",
    "postal_code": "04-081",
    "room_name": "Room 5",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2027-07-01",
    "blocked_periods": [
     {
@@ -964,7 +964,7 @@
    "city": "Warszawa",
    "postal_code": "04-081",
    "room_name": "Room 6",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2027-07-01",
    "blocked_periods": [
     {
@@ -986,7 +986,7 @@
    "city": "Piastów",
    "postal_code": " 05-820 ",
    "room_name": "Cała nieruchomość",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2027-01-21",
    "blocked_periods": [
     {
@@ -1096,7 +1096,7 @@
    "city": "Warszawa",
    "postal_code": "00-132",
    "room_name": "Room 1",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2027-02-17",
    "blocked_periods": [
     {
@@ -1118,7 +1118,7 @@
    "city": "Warszawa",
    "postal_code": "00-132",
    "room_name": "Room 2",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2027-02-17",
    "blocked_periods": [
     {
@@ -1140,7 +1140,7 @@
    "city": "Warszawa",
    "postal_code": "00-132",
    "room_name": "Room 3",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2027-02-16",
    "blocked_periods": [
     {
@@ -1206,7 +1206,7 @@
    "city": "Warszawa",
    "postal_code": "00-844",
    "room_name": "Cała nieruchomość",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2027-01-01",
    "blocked_periods": [
     {
@@ -1232,7 +1232,7 @@
    "city": "Warszawa",
    "postal_code": "00-844",
    "room_name": "Cała nieruchomość",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2026-12-07",
    "blocked_periods": [
     {
@@ -1276,7 +1276,7 @@
    "city": "Warszawa",
    "postal_code": "00-132",
    "room_name": "Room 2",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2027-02-18",
    "blocked_periods": [
     {
@@ -1320,7 +1320,7 @@
    "city": "Warszawa",
    "postal_code": "02-367",
    "room_name": "Room 1",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2027-03-01",
    "blocked_periods": [
     {
@@ -1342,7 +1342,7 @@
    "city": "Warszawa",
    "postal_code": "02-367",
    "room_name": "Room 2",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2027-03-01",
    "blocked_periods": [
     {
@@ -1364,7 +1364,7 @@
    "city": "Warszawa",
    "postal_code": "02-367",
    "room_name": "Room 3",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2027-03-01",
    "blocked_periods": [
     {
@@ -1386,7 +1386,7 @@
    "city": "Warszawa",
    "postal_code": "00-527",
    "room_name": "Room 1",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2027-07-16",
    "blocked_periods": [
     {
@@ -1408,7 +1408,7 @@
    "city": "Warszawa",
    "postal_code": "00-527",
    "room_name": "Room 2",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2027-07-01",
    "blocked_periods": [
     {
@@ -1430,7 +1430,7 @@
    "city": "Warszawa",
    "postal_code": "00-527",
    "room_name": "Room 3",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2027-07-01",
    "blocked_periods": [
     {
@@ -1628,7 +1628,7 @@
    "city": "Warszawa",
    "postal_code": "00-526",
    "room_name": "Cała nieruchomość",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2027-03-01",
    "blocked_periods": [
     {
@@ -1804,7 +1804,7 @@
    "city": "Warszawa",
    "postal_code": "03-922",
    "room_name": "Całe mieszkanie",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2026-12-07",
    "blocked_periods": [
     {
@@ -2214,7 +2214,7 @@
    "city": "Warszawa",
    "postal_code": "02-116",
    "room_name": "Room 1",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2027-02-11",
    "blocked_periods": [
     {
@@ -2236,7 +2236,7 @@
    "city": "Warszawa",
    "postal_code": "02-116",
    "room_name": "Room 2",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2027-02-16",
    "blocked_periods": [
     {
@@ -2258,7 +2258,7 @@
    "city": "Warszawa",
    "postal_code": "02-116",
    "room_name": "Room 3",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2027-02-15",
    "blocked_periods": [
     {
@@ -2280,7 +2280,7 @@
    "city": "Warszawa",
    "postal_code": "02-116",
    "room_name": "Room 4",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2027-02-16",
    "blocked_periods": [
     {
@@ -2346,7 +2346,7 @@
    "city": "Warszawa",
    "postal_code": "00-849",
    "room_name": "Room 1",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2027-07-01",
    "blocked_periods": [
     {
@@ -2368,7 +2368,7 @@
    "city": "Warszawa",
    "postal_code": "00-849",
    "room_name": "Room 2",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2027-02-16",
    "blocked_periods": [
     {
@@ -2390,7 +2390,7 @@
    "city": "Warszawa",
    "postal_code": "00-849",
    "room_name": "Room 3",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2027-02-17",
    "blocked_periods": [
     {
@@ -2566,7 +2566,7 @@
    "city": "Warszawa",
    "postal_code": "00-850",
    "room_name": "Room 1",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2027-09-16",
    "blocked_periods": [
     {
@@ -2588,7 +2588,7 @@
    "city": "Warszawa",
    "postal_code": "00-850",
    "room_name": "Room 2",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2027-02-16",
    "blocked_periods": [
     {
@@ -2610,7 +2610,7 @@
    "city": "Warszawa",
    "postal_code": "00-850",
    "room_name": "Room 3",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2027-02-16",
    "blocked_periods": [
     {
@@ -2632,7 +2632,7 @@
    "city": "Warszawa",
    "postal_code": "00-850",
    "room_name": "Room 4",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2027-02-16",
    "blocked_periods": [
     {
@@ -2720,7 +2720,7 @@
    "city": "Warszawa",
    "postal_code": "02-785",
    "room_name": "ROOM 1",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2027-02-01",
    "blocked_periods": [
     {
@@ -2742,7 +2742,7 @@
    "city": "Warszawa",
    "postal_code": "02-785",
    "room_name": "ROOM 2",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2027-01-02",
    "blocked_periods": [
     {
@@ -2764,7 +2764,7 @@
    "city": "Warszawa",
    "postal_code": "02-785",
    "room_name": "ROOM 3",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2027-02-15",
    "blocked_periods": [
     {
@@ -2786,7 +2786,7 @@
    "city": "Warszawa",
    "postal_code": "02-508",
    "room_name": "Room 1",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2027-02-16",
    "blocked_periods": [
     {
@@ -2808,7 +2808,7 @@
    "city": "Warszawa",
    "postal_code": "02-508",
    "room_name": "Room 2",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2027-02-14",
    "blocked_periods": [
     {
@@ -2830,7 +2830,7 @@
    "city": "Warszawa",
    "postal_code": "02-508",
    "room_name": "Room 3",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2027-07-01",
    "blocked_periods": [
     {
@@ -2852,7 +2852,7 @@
    "city": "Warszawa",
    "postal_code": "02-508",
    "room_name": "Room 4",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2027-03-01",
    "blocked_periods": [
     {
@@ -3030,7 +3030,7 @@
    "city": "Warszawa",
    "postal_code": "00-578",
    "room_name": "Cała nieruchomość",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2027-02-16",
    "blocked_periods": [
     {
@@ -3074,7 +3074,7 @@
    "city": "Warszawa",
    "postal_code": "01-015",
    "room_name": "Room 1",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2027-02-17",
    "blocked_periods": [
     {
@@ -3096,7 +3096,7 @@
    "city": "Warszawa",
    "postal_code": "01-015",
    "room_name": "Room 2",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2026-12-18",
    "blocked_periods": [
     {
@@ -3118,7 +3118,7 @@
    "city": "Warszawa",
    "postal_code": "01-015",
    "room_name": "Room 3",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2027-02-17",
    "blocked_periods": [
     {
@@ -3188,7 +3188,7 @@
    "city": "Warszawa",
    "postal_code": "03-138",
    "room_name": "Cała nieruchomość",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2026-12-11",
    "blocked_periods": [
     {
@@ -3390,7 +3390,7 @@
    "city": "Warszawa",
    "postal_code": "02-972",
    "room_name": "Cała nieruchomość",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2026-12-20",
    "blocked_periods": [
     {
@@ -3412,7 +3412,7 @@
    "city": "Warszawa",
    "postal_code": "02-109",
    "room_name": "Cała nieruchomość",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2027-07-01",
    "blocked_periods": [
     {
@@ -3434,7 +3434,7 @@
    "city": "Warszawa",
    "postal_code": "00-824",
    "room_name": "Room 1",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2027-02-16",
    "blocked_periods": [
     {
@@ -3456,7 +3456,7 @@
    "city": "Warszawa",
    "postal_code": "00-824",
    "room_name": "Room 2",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2027-02-16",
    "blocked_periods": [
     {
@@ -3644,7 +3644,7 @@
    "city": "Warszawa",
    "postal_code": "00-679",
    "room_name": "Room 1",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2027-07-01",
    "blocked_periods": [
     {
@@ -3666,7 +3666,7 @@
    "city": "Warszawa",
    "postal_code": "00-679",
    "room_name": "Room 2",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2027-07-01",
    "blocked_periods": [
     {
@@ -3688,7 +3688,7 @@
    "city": "Warszawa",
    "postal_code": "00-679",
    "room_name": "Room 3",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2027-07-01",
    "blocked_periods": [
     {
@@ -3710,7 +3710,7 @@
    "city": "Warszawa",
    "postal_code": "02-677",
    "room_name": "Room 1",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2027-02-01",
    "blocked_periods": [
     {
@@ -3732,7 +3732,7 @@
    "city": "Warszawa",
    "postal_code": "02-677",
    "room_name": "Room 2",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2027-02-01",
    "blocked_periods": [
     {
@@ -3776,9 +3776,14 @@
    "city": "Warszawa",
    "postal_code": "02-384",
    "room_name": "Cała nieruchomość",
-   "size_sqm": 0,
-   "available_from": "2026-12-07",
-   "blocked_periods": [],
+   "size_sqm": null,
+   "available_from": "2027-05-01",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-04-30"
+    }
+   ],
    "currency_code": "PLN",
    "rents": 4600,
    "deposit": {
@@ -3837,7 +3842,7 @@
    "city": "Warszawa",
    "postal_code": "00-012",
    "room_name": "Cała nieruchomość",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2027-02-08",
    "blocked_periods": [
     {
@@ -3903,7 +3908,7 @@
    "city": "Warszawa",
    "postal_code": "00-012",
    "room_name": "Cała nieruchomość",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2027-07-01",
    "blocked_periods": [
     {
@@ -3925,7 +3930,7 @@
    "city": "Warszawa",
    "postal_code": "00-019",
    "room_name": "Cała nieruchomość",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2027-02-28",
    "blocked_periods": [
     {
@@ -3947,7 +3952,7 @@
    "city": "Warszawa",
    "postal_code": "00-127",
    "room_name": "Room 1",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2027-02-16",
    "blocked_periods": [
     {
@@ -3969,7 +3974,7 @@
    "city": "Warszawa",
    "postal_code": "00-127",
    "room_name": "Room 2",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2027-02-16",
    "blocked_periods": [
     {
@@ -4035,7 +4040,7 @@
    "city": "Warszawa",
    "postal_code": "00-894",
    "room_name": "Room 1",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2027-02-16",
    "blocked_periods": [
     {
@@ -4057,7 +4062,7 @@
    "city": "Warszawa",
    "postal_code": "00-894",
    "room_name": "Room 2",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2027-02-16",
    "blocked_periods": [
     {
@@ -4079,7 +4084,7 @@
    "city": "Warszawa",
    "postal_code": "00-894",
    "room_name": "Room 3",
-   "size_sqm": 0,
+   "size_sqm": null,
    "available_from": "2027-07-01",
    "blocked_periods": [
     {

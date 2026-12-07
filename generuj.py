@@ -104,11 +104,21 @@ def zbuduj(son, dzis):
             while d <= do:
                 zajete.setdefault(a.get("room_id"), set()).add(d)
                 d += timedelta(days=1)
-        for r in son.lista(f"estates/{e['id']}/rooms"):
-            if r.get("is_archived") or str(r["id"]) in pomin["pokoje"] or not kwota(r.get("expected_rent")):
+        aktywne = [r for r in son.lista(f"estates/{e['id']}/rooms") if not r.get("is_archived")]
+        # SON typ 3 = cała nieruchomość. Gdy mieszkanie ma też pokoje, zajęty pokój blokuje całość,
+        # a zajęta całość blokuje każdy pokój (inaczej platforma sprzeda to samo dwa razy).
+        cale = {r["id"] for r in aktywne if str(r.get("type")) == "3"}
+        dni_pokoi = set().union(*(zajete.get(r["id"], set()) for r in aktywne if r["id"] not in cale))
+        dni_calosci = set().union(*(zajete.get(i, set()) for i in cale))
+        blok_pokoi = any(r.get("is_under_renovation") or r.get("is_blocked_reservation")
+                         for r in aktywne if r["id"] not in cale)
+        for r in aktywne:
+            if str(r["id"]) in pomin["pokoje"] or not kwota(r.get("expected_rent")):
                 continue
-            dni = zajete.get(r["id"], set())
-            zablokowany = bool(r.get("is_under_renovation") or r.get("is_blocked_reservation"))
+            cala = r["id"] in cale
+            dni = zajete.get(r["id"], set()) | (dni_pokoi if cala else dni_calosci)
+            zablokowany = bool(r.get("is_under_renovation") or r.get("is_blocked_reservation")
+                               or (cala and blok_pokoi))
             wolny_od = None
             if not zablokowany:
                 d = dzis
@@ -123,7 +133,7 @@ def zbuduj(son, dzis):
                 "city": e.get("city"),
                 "postal_code": e.get("zip"),
                 "room_name": r.get("name") or "",
-                "size_sqm": r.get("floorage"),
+                "size_sqm": r.get("floorage") or None,  # 0 w SON = nie wpisano
                 "available_from": wolny_od,
                 "blocked_periods": okresy(dni),
                 "currency_code": "PLN",
