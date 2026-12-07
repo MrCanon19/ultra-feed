@@ -2,7 +2,7 @@
  "provider": "Ultra Rooms",
  "source": "SON (System Obsługi Najmu)",
  "integration_type": "availabilities_and_price",
- "updated_at": "2026-12-07T10:14:02+00:00",
+ "updated_at": "2026-12-07T10:18:15+00:00",
  "listings": [
   {
    "listing_reference_id": "182",
@@ -1975,7 +1975,7 @@
    "city": "Warszawa",
    "postal_code": "00-873",
    "room_name": "Room 2",
-   "size_sqm": 8220,
+   "size_sqm": 82,
    "available_from": "2026-12-07",
    "blocked_periods": [],
    "currency_code": "PLN",
