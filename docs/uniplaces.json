@@ -2,7 +2,7 @@
  "provider": "Ultra Rooms",
  "source": "SON (System Obsługi Najmu)",
  "integration_type": "availabilities_and_price",
- "updated_at": "2026-12-07T10:18:15+00:00",
+ "updated_at": "2026-12-07T12:51:04+00:00",
  "listings": [
   {
    "listing_reference_id": "182",
@@ -95,8 +95,12 @@
    "postal_code": "02-508",
    "room_name": "Room 1",
    "size_sqm": 8,
-   "available_from": "2026-12-07",
+   "available_from": "2026-12-08",
    "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2026-12-07"
+    },
     {
      "from": "2026-12-18",
      "to": "2027-02-01"
@@ -117,8 +121,13 @@
    "postal_code": "02-508",
    "room_name": "Room 2",
    "size_sqm": 8,
-   "available_from": "2026-12-07",
-   "blocked_periods": [],
+   "available_from": "2027-01-21",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-01-20"
+    }
+   ],
    "currency_code": "PLN",
    "rents": 2000,
    "deposit": {
@@ -2462,6 +2471,10 @@
     {
      "from": "2026-12-07",
      "to": "2026-12-30"
+    },
+    {
+     "from": "2027-01-01",
+     "to": "2027-12-31"
     }
    ],
    "currency_code": "PLN",
@@ -2875,8 +2888,13 @@
    "postal_code": "02-793",
    "room_name": "Room 1",
    "size_sqm": 15,
-   "available_from": "2026-12-07",
-   "blocked_periods": [],
+   "available_from": "2027-03-16",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2027-03-15"
+    }
+   ],
    "currency_code": "PLN",
    "rents": 2500,
    "deposit": {
@@ -2936,8 +2954,13 @@
    "postal_code": "03-980",
    "room_name": "Room 2",
    "size_sqm": 6.5,
-   "available_from": "2026-12-07",
-   "blocked_periods": [],
+   "available_from": "2026-12-08",
+   "blocked_periods": [
+    {
+     "from": "2026-12-07",
+     "to": "2026-12-07"
+    }
+   ],
    "currency_code": "PLN",
    "rents": 1550,
    "deposit": {
@@ -2953,11 +2976,11 @@
    "postal_code": "03-980",
    "room_name": "Room 3",
    "size_sqm": 9,
-   "available_from": "2026-12-09",
+   "available_from": "2026-12-08",
    "blocked_periods": [
     {
      "from": "2026-12-07",
-     "to": "2026-12-08"
+     "to": "2026-12-07"
     }
    ],
    "currency_code": "PLN",
@@ -3482,8 +3505,8 @@
    "available_from": "2026-12-07",
    "blocked_periods": [
     {
-     "from": "2027-01-23",
-     "to": "2027-02-23"
+     "from": "2026-12-27",
+     "to": "2027-06-30"
     }
    ],
    "currency_code": "PLN",
