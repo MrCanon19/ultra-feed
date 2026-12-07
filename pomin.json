@@ -1,0 +1,10 @@
+{
+ "_opis": "Mieszkania (id estate z SON) i pokoje (id room z SON), których NIE wysyłamy na platformy. Pokoje bez ceny (expected_rent 0 lub brak) wypadają same.",
+ "mieszkania": {
+  "73": "Jagiellońska 4/68: nieaktualne (Michał 06.11.2026)",
+  "74": "Jagiellońska 4/16: nieaktualne (Michał 06.11.2026)",
+  "79": "Jagiellońska 4/68 Studio małe: nieaktualne (Michał 06.11.2026)",
+  "80": "Jagiellońska 4/68 Studio duże: nieaktualne (Michał 06.11.2026)"
+ },
+ "pokoje": {}
+}
