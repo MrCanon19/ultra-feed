@@ -21,7 +21,9 @@ Plik JSON z wolnymi terminami i cenami pokoi Ultra, liczony co godzinę prosto z
 
 ## Jak działa
 
-- GitHub Actions (`.github/workflows/feed.yml`) co godzinę: `generuj.py` → `docs/uniplaces.json` → commit tylko przy zmianie danych → GitHub Pages.
+- **Co godzinę (o :17) uruchamia go n8n na Mikrusie** (workflow „Ultra: feed platform co godzinę (GitHub)”, wywołanie `workflow_dispatch` tokenem ograniczonym do tego repo), bo harmonogram GitHuba w tym repo nie ruszył ani razu 07.12.2026. Harmonogram w `feed.yml` zostaje jako drugi tor.
+- GitHub Actions (`.github/workflows/feed.yml`): `generuj.py` → `docs/uniplaces.json` → commit tylko przy zmianie danych → GitHub Pages.
+- Błąd w n8n = alert na Telegramie (grupa „Alerty n8n”).
 - Bezpiecznik: gdy SON zwróci mniej niż 90% pokoi z poprzedniego feedu albo nie odpowie, workflow kończy się błędem i zostaje poprzedni plik (GitHub wysyła wtedy maila).
 - Ochrona harmonogramu: każde uruchomienie włącza workflow przez API, bo GitHub wyłącza harmonogram w publicznym repo po 60 dniach bez aktywności.
 - Token SON: sekret repo `SON_TOKEN` (ten sam co `son-api-token` w Keychain).
@@ -39,7 +41,7 @@ gh workflow run feed.yml -R MrCanon19/ultra-feed                                
 - Feed Uniplaces: https://mrcanon19.github.io/ultra-feed/uniplaces.json, co godzinę z SON.
 - Dane: pokoje, ceny, kaucje i rezerwacje z SON; bez archiwalnych, bez ceny i z `pomin.json`.
 - Wyłączenie mieszkania = wpis w `pomin.json`.
-- Awaria SON albo nagły spadek liczby pokoi = błąd workflow, zostaje stary plik, mail od GitHuba.
+- Uruchamia n8n co godzinę (o :17); awaria SON albo nagły spadek liczby pokoi = błąd workflow, zostaje stary plik, mail od GitHuba.
 - Uniplaces dostał adres 07.12; Hollie (Spotahome) dostała pytania 07.12, czekamy (SON nie ma zdjęć ani współrzędnych).
 - Całość mieszkania i jego pokoje blokują się wzajemnie.
-- Po końcu pracy w SON (najpóźniej 15.12.2026) sprawdzić, czy `SON_TOKEN` nadal działa.
+- Po końcu pracy w SON (najpóźniej 15.12.2026) sprawdzić, czy `SON_TOKEN` nadal działa; token GitHuba dla n8n wygasa 07.12.2027 (przypomnienie w Kalendarzu 30.11.2027).
