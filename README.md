@@ -3,13 +3,15 @@
 Plik JSON z wolnymi terminami i cenami pokoi Ultra, liczony co godzinę prosto z SON (źródło prawdy). Platformy pobierają go same, więc nie trzeba niczego przepisywać ręcznie.
 
 - **Adres feedu Uniplaces:** https://mrcanon19.github.io/ultra-feed/uniplaces.json
-- **Spotahome:** jeszcze nie; czeka na odpowiedź Hollie (ich feed przejmuje całe ogłoszenia: tytuł, min. 5 zdjęć, opis, i zdejmuje te, których nie ma w pliku).
+- **Uniplaces:** mail z adresem wysłany na key@uniplaces.com 07.12.2026 10:20 (konto najem); czekamy, aż podepną.
+- **Spotahome:** jeszcze nie; czeka na odpowiedź Hollie. Ich feed wymaga całych ogłoszeń (tytuł po angielsku, min. 5 zdjęć, współrzędne), a SON nie ma zdjęć ani współrzędnych (sprawdzone 07.12); ogłoszenia utworzone z feedu znikają, gdy wypadną z pliku.
 
 ## Skąd są dane
 
 - Pokoje, cena (`expected_rent`) i kaucja (`deposit_required`) z SON.
 - Zajęte dni: rezerwacje SON (`accommodations`) typu 0, 1, 2 i 11 (10 = anulowana), jak w `kontrola-kalendarzy`. `date_to` = dzień wyjazdu, liczony jako zajęty.
 - `available_from` = pierwszy wolny dzień od dziś; `blocked_periods` = zajęte okresy na 2 lata do przodu.
+- Mieszkania wynajmowane i w całości (SON typ pokoju 3, „Cała nieruchomość”), i na pokoje (dziś Włodarzewska 67/8): zajęty pokój blokuje całość, zajęta całość blokuje każdy pokój; flaga remontu lub blokady któregoś pokoju blokuje całość.
 - `listing_reference_id` = id pokoju w SON, `property_reference_id` = id mieszkania w SON.
 
 ## Czego nie wysyłamy
@@ -38,5 +40,6 @@ gh workflow run feed.yml -R MrCanon19/ultra-feed                                
 - Dane: pokoje, ceny, kaucje i rezerwacje z SON; bez archiwalnych, bez ceny i z `pomin.json`.
 - Wyłączenie mieszkania = wpis w `pomin.json`.
 - Awaria SON albo nagły spadek liczby pokoi = błąd workflow, zostaje stary plik, mail od GitHuba.
-- Spotahome: czeka na odpowiedź Hollie.
+- Uniplaces dostał adres 07.12; Spotahome czeka na Hollie (SON nie ma zdjęć ani współrzędnych).
+- Całość mieszkania i jego pokoje blokują się wzajemnie.
 - Po końcu pracy w SON (najpóźniej 15.12.2026) sprawdzić, czy `SON_TOKEN` nadal działa.
