@@ -5,7 +5,7 @@ Plik JSON z wolnymi terminami i cenami pokoi Ultra, liczony co godzinę prosto z
 - **Adres feedu Uniplaces:** https://mrcanon19.github.io/ultra-feed/uniplaces.json
 - **Uniplaces:** mail z adresem wysłany na key@uniplaces.com 07.12.2026 10:20 (konto najem); czekamy, aż podepną.
 - **Adres feedu Spotahome:** https://mrcanon19.github.io/ultra-feed/spotahome.json (wersja „compressed”: cena, kaucja, opłata administracyjna, zajętość; 153 pokoje, walidator Spotahome 08.12: bez błędów).
-- **Spotahome:** link do wysłania Hollie; ich zespół wdraża go w kilka dni. Feed compressed niczego nie tworzy ani nie zdejmuje, tylko nadpisuje ceny i kalendarz istniejących ogłoszeń. Opis formatu: `../spotahome-compressed-feed-wymagania.pdf` (poza tym repo).
+- **Spotahome:** link wysłany Hollie 08.12.2026 (z pytaniem o id i walutę PLN); ich zespół wdraża go w kilka dni. Znak, że działa: Solidarności 92/6 pok. 1 (Spotahome 1321277) spada z 2500 do 2400 zł; sprawdzenie w Kalendarzu 11.12.2026 9:00. Feed compressed niczego nie tworzy ani nie zdejmuje, tylko nadpisuje ceny i kalendarz istniejących ogłoszeń. Opis formatu: `../spotahome-compressed-feed-wymagania.pdf` (poza tym repo).
 
 ## Spotahome: co trzeba wiedzieć
 
