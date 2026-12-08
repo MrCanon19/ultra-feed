@@ -1,0 +1,2460 @@
+{
+ "properties": [
+  {
+   "id": "782280",
+   "pricing": {
+    "monthly": 2100,
+    "deposit": 2100,
+    "admin_fee": 2100
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-28"
+     }
+    ]
+   }
+  },
+  {
+   "id": "782281",
+   "pricing": {
+    "monthly": 2100,
+    "deposit": 2100,
+    "admin_fee": 2100
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-28"
+     }
+    ]
+   }
+  },
+  {
+   "id": "782282",
+   "pricing": {
+    "monthly": 2100,
+    "deposit": 2100,
+    "admin_fee": 2100
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-06-30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "782284",
+   "pricing": {
+    "monthly": 2000,
+    "deposit": 2000,
+    "admin_fee": 2000
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-15"
+     }
+    ]
+   }
+  },
+  {
+   "id": "782285",
+   "pricing": {
+    "monthly": 2000,
+    "deposit": 2000,
+    "admin_fee": 2000
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-15"
+     }
+    ]
+   }
+  },
+  {
+   "id": "782286",
+   "pricing": {
+    "monthly": 2000,
+    "deposit": 2000,
+    "admin_fee": 2000
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-28"
+     }
+    ]
+   }
+  },
+  {
+   "id": "782287",
+   "pricing": {
+    "monthly": 2000,
+    "deposit": 2000,
+    "admin_fee": 2000
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-15"
+     }
+    ]
+   }
+  },
+  {
+   "id": "785599",
+   "pricing": {
+    "monthly": 2000,
+    "deposit": 2000,
+    "admin_fee": 2000
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-14"
+     }
+    ]
+   }
+  },
+  {
+   "id": "785600",
+   "pricing": {
+    "monthly": 1800,
+    "deposit": 1800,
+    "admin_fee": 1800
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-01-31"
+     }
+    ]
+   }
+  },
+  {
+   "id": "785601",
+   "pricing": {
+    "monthly": 1800,
+    "deposit": 1800,
+    "admin_fee": 1800
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-07-31"
+     }
+    ]
+   }
+  },
+  {
+   "id": "785602",
+   "pricing": {
+    "monthly": 1800,
+    "deposit": 1800,
+    "admin_fee": 1800
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-28"
+     }
+    ]
+   }
+  },
+  {
+   "id": "785603",
+   "pricing": {
+    "monthly": 1800,
+    "deposit": 1800,
+    "admin_fee": 1800
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-06-30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "785604",
+   "pricing": {
+    "monthly": 2000,
+    "deposit": 2000,
+    "admin_fee": 2000
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-06-30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "785618",
+   "pricing": {
+    "monthly": 2000,
+    "deposit": 2000,
+    "admin_fee": 2000
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-28"
+     }
+    ]
+   }
+  },
+  {
+   "id": "785619",
+   "pricing": {
+    "monthly": 2000,
+    "deposit": 2000,
+    "admin_fee": 2000
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-28"
+     }
+    ]
+   }
+  },
+  {
+   "id": "785620",
+   "pricing": {
+    "monthly": 2000,
+    "deposit": 2000,
+    "admin_fee": 2000
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-28"
+     }
+    ]
+   }
+  },
+  {
+   "id": "785630",
+   "pricing": {
+    "monthly": 2300,
+    "deposit": 2300,
+    "admin_fee": 2300
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-28"
+     }
+    ]
+   }
+  },
+  {
+   "id": "785631",
+   "pricing": {
+    "monthly": 2100,
+    "deposit": 2100,
+    "admin_fee": 2100
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-17"
+     }
+    ]
+   }
+  },
+  {
+   "id": "785632",
+   "pricing": {
+    "monthly": 2500,
+    "deposit": 2500,
+    "admin_fee": 2500
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-06-28"
+     }
+    ]
+   }
+  },
+  {
+   "id": "787280",
+   "pricing": {
+    "monthly": 2500,
+    "deposit": 2500,
+    "admin_fee": 2500
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-06-30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "787281",
+   "pricing": {
+    "monthly": 2200,
+    "deposit": 2200,
+    "admin_fee": 2200
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-15"
+     }
+    ]
+   }
+  },
+  {
+   "id": "787282",
+   "pricing": {
+    "monthly": 2200,
+    "deposit": 2200,
+    "admin_fee": 2200
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-16"
+     }
+    ]
+   }
+  },
+  {
+   "id": "810151",
+   "pricing": {
+    "monthly": 2600,
+    "deposit": 2600,
+    "admin_fee": 2600
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-15"
+     }
+    ]
+   }
+  },
+  {
+   "id": "810152",
+   "pricing": {
+    "monthly": 2600,
+    "deposit": 2600,
+    "admin_fee": 2600
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-15"
+     }
+    ]
+   }
+  },
+  {
+   "id": "854107",
+   "pricing": {
+    "monthly": 1600,
+    "deposit": 1600,
+    "admin_fee": 800
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-28"
+     }
+    ]
+   }
+  },
+  {
+   "id": "854108",
+   "pricing": {
+    "monthly": 1600,
+    "deposit": 1600,
+    "admin_fee": 800
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-28"
+     }
+    ]
+   }
+  },
+  {
+   "id": "854109",
+   "pricing": {
+    "monthly": 1550,
+    "deposit": 1550,
+    "admin_fee": 775
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-01-31"
+     }
+    ]
+   }
+  },
+  {
+   "id": "854110",
+   "pricing": {
+    "monthly": 1550,
+    "deposit": 1550,
+    "admin_fee": 775
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-28"
+     }
+    ]
+   }
+  },
+  {
+   "id": "854111",
+   "pricing": {
+    "monthly": 1800,
+    "deposit": 1800,
+    "admin_fee": 900
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-14"
+     }
+    ]
+   }
+  },
+  {
+   "id": "854112",
+   "pricing": {
+    "monthly": 1550,
+    "deposit": 1550,
+    "admin_fee": 775
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-15"
+     }
+    ]
+   }
+  },
+  {
+   "id": "854113",
+   "pricing": {
+    "monthly": 1550,
+    "deposit": 1550,
+    "admin_fee": 775
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-15"
+     }
+    ]
+   }
+  },
+  {
+   "id": "854115",
+   "pricing": {
+    "monthly": 1800,
+    "deposit": 1800,
+    "admin_fee": 1800
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-21"
+     }
+    ]
+   }
+  },
+  {
+   "id": "854116",
+   "pricing": {
+    "monthly": 1800,
+    "deposit": 1800,
+    "admin_fee": 1800
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-01-05"
+     }
+    ]
+   }
+  },
+  {
+   "id": "854117",
+   "pricing": {
+    "monthly": 1800,
+    "deposit": 1800,
+    "admin_fee": 1800
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2026-12-20"
+     },
+     {
+      "from": "2027-01-23",
+      "to": "2027-05-02"
+     }
+    ]
+   }
+  },
+  {
+   "id": "854118",
+   "pricing": {
+    "monthly": 1800,
+    "deposit": 1800,
+    "admin_fee": 1800
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2026-12-31"
+     },
+     {
+      "from": "2027-02-27",
+      "to": "2027-08-01"
+     }
+    ]
+   }
+  },
+  {
+   "id": "854119",
+   "pricing": {
+    "monthly": 1800,
+    "deposit": 1800,
+    "admin_fee": 1800
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-08-31"
+     }
+    ]
+   }
+  },
+  {
+   "id": "854120",
+   "pricing": {
+    "monthly": 1800,
+    "deposit": 1800,
+    "admin_fee": 1800
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2026-12-17"
+     },
+     {
+      "from": "2027-01-25",
+      "to": "2027-04-30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "854122",
+   "pricing": {
+    "monthly": 2000,
+    "deposit": 2000,
+    "admin_fee": 2000
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-10"
+     }
+    ]
+   }
+  },
+  {
+   "id": "854123",
+   "pricing": {
+    "monthly": 2000,
+    "deposit": 2000,
+    "admin_fee": 2000
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-15"
+     }
+    ]
+   }
+  },
+  {
+   "id": "854124",
+   "pricing": {
+    "monthly": 2000,
+    "deposit": 2000,
+    "admin_fee": 2000
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-14"
+     }
+    ]
+   }
+  },
+  {
+   "id": "854125",
+   "pricing": {
+    "monthly": 2000,
+    "deposit": 2000,
+    "admin_fee": 2000
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-15"
+     }
+    ]
+   }
+  },
+  {
+   "id": "854142",
+   "pricing": {
+    "monthly": 1900,
+    "deposit": 1900,
+    "admin_fee": 1900
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-15"
+     }
+    ]
+   }
+  },
+  {
+   "id": "854143",
+   "pricing": {
+    "monthly": 1900,
+    "deposit": 1900,
+    "admin_fee": 1900
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-13"
+     }
+    ]
+   }
+  },
+  {
+   "id": "854144",
+   "pricing": {
+    "monthly": 2300,
+    "deposit": 2300,
+    "admin_fee": 2300
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-06-30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "854145",
+   "pricing": {
+    "monthly": 1900,
+    "deposit": 1900,
+    "admin_fee": 1900
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-28"
+     }
+    ]
+   }
+  },
+  {
+   "id": "863844",
+   "pricing": {
+    "monthly": 1900,
+    "deposit": 1900,
+    "admin_fee": 1900
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-01-31"
+     }
+    ]
+   }
+  },
+  {
+   "id": "863845",
+   "pricing": {
+    "monthly": 2300,
+    "deposit": 2300,
+    "admin_fee": 2300
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-01-01"
+     }
+    ]
+   }
+  },
+  {
+   "id": "863846",
+   "pricing": {
+    "monthly": 1900,
+    "deposit": 1900,
+    "admin_fee": 1900
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-14"
+     }
+    ]
+   }
+  },
+  {
+   "id": "863849",
+   "pricing": {
+    "monthly": 1550,
+    "deposit": 1550,
+    "admin_fee": 775
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2026-12-27"
+     }
+    ]
+   }
+  },
+  {
+   "id": "863850",
+   "pricing": {
+    "monthly": 1550,
+    "deposit": 1550,
+    "admin_fee": 775
+   },
+   "availabilities": {
+    "available_from": "2026-12-08"
+   }
+  },
+  {
+   "id": "863851",
+   "pricing": {
+    "monthly": 1600,
+    "deposit": 1600,
+    "admin_fee": 800
+   },
+   "availabilities": {
+    "available_from": "2026-12-08"
+   }
+  },
+  {
+   "id": "863852",
+   "pricing": {
+    "monthly": 1600,
+    "deposit": 1600,
+    "admin_fee": 800
+   },
+   "availabilities": {
+    "available_from": "2026-12-08"
+   }
+  },
+  {
+   "id": "863853",
+   "pricing": {
+    "monthly": 1800,
+    "deposit": 1800,
+    "admin_fee": 900
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2026-12-13"
+     }
+    ]
+   }
+  },
+  {
+   "id": "863854",
+   "pricing": {
+    "monthly": 1550,
+    "deposit": 1550,
+    "admin_fee": 775
+   },
+   "availabilities": {
+    "available_from": "2026-12-08"
+   }
+  },
+  {
+   "id": "863871",
+   "pricing": {
+    "monthly": 2100,
+    "deposit": 2100,
+    "admin_fee": 2100
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-28"
+     }
+    ]
+   }
+  },
+  {
+   "id": "863872",
+   "pricing": {
+    "monthly": 2000,
+    "deposit": 2000,
+    "admin_fee": 2000
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-28"
+     }
+    ]
+   }
+  },
+  {
+   "id": "863873",
+   "pricing": {
+    "monthly": 2000,
+    "deposit": 2000,
+    "admin_fee": 2000
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-15"
+     }
+    ]
+   }
+  },
+  {
+   "id": "863874",
+   "pricing": {
+    "monthly": 2100,
+    "deposit": 2100,
+    "admin_fee": 2100
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-15"
+     }
+    ]
+   }
+  },
+  {
+   "id": "933319",
+   "pricing": {
+    "monthly": 2100,
+    "deposit": 2100,
+    "admin_fee": 2100
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-15"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1241310",
+   "pricing": {
+    "monthly": 2500,
+    "deposit": 2500,
+    "admin_fee": 2500
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-06-30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1241311",
+   "pricing": {
+    "monthly": 2000,
+    "deposit": 2000,
+    "admin_fee": 2000
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-06-30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1241312",
+   "pricing": {
+    "monthly": 2000,
+    "deposit": 2000,
+    "admin_fee": 2000
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-06-30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1252422",
+   "pricing": {
+    "monthly": 2200,
+    "deposit": 2200,
+    "admin_fee": 2200
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-15"
+     },
+     {
+      "from": "2027-02-23",
+      "to": "2027-06-30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1252423",
+   "pricing": {
+    "monthly": 2200,
+    "deposit": 2200,
+    "admin_fee": 2200
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-15"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1252424",
+   "pricing": {
+    "monthly": 2500,
+    "deposit": 2500,
+    "admin_fee": 2500
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-28"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1252431",
+   "pricing": {
+    "monthly": 2100,
+    "deposit": 2100,
+    "admin_fee": 2100
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2026-12-31"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1252432",
+   "pricing": {
+    "monthly": 2100,
+    "deposit": 2100,
+    "admin_fee": 2100
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-06-30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1252433",
+   "pricing": {
+    "monthly": 2500,
+    "deposit": 2500,
+    "admin_fee": 2500
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2026-12-30"
+     },
+     {
+      "from": "2027-01-01",
+      "to": "2027-12-31"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1252449",
+   "pricing": {
+    "monthly": 2200,
+    "deposit": 2200,
+    "admin_fee": 2200
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-15"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1252450",
+   "pricing": {
+    "monthly": 2200,
+    "deposit": 2200,
+    "admin_fee": 2200
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-15"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1252452",
+   "pricing": {
+    "monthly": 2200,
+    "deposit": 2200,
+    "admin_fee": 2200
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-08-31"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1252453",
+   "pricing": {
+    "monthly": 2300,
+    "deposit": 2300,
+    "admin_fee": 2300
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-03-07"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1252461",
+   "pricing": {
+    "monthly": 2700,
+    "deposit": 2700,
+    "admin_fee": 2700
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-06-30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1252462",
+   "pricing": {
+    "monthly": 2700,
+    "deposit": 2700,
+    "admin_fee": 2700
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-06-30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1261855",
+   "pricing": {
+    "monthly": 2200,
+    "deposit": 2200,
+    "admin_fee": 2200
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-15"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1261856",
+   "pricing": {
+    "monthly": 2200,
+    "deposit": 2200,
+    "admin_fee": 2200
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2026-12-31"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1261857",
+   "pricing": {
+    "monthly": 2500,
+    "deposit": 2500,
+    "admin_fee": 2500
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-06-30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1261859",
+   "pricing": {
+    "monthly": 2250,
+    "deposit": 2250,
+    "admin_fee": 2250
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-27",
+      "to": "2027-06-30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1261860",
+   "pricing": {
+    "monthly": 1950,
+    "deposit": 1950,
+    "admin_fee": 1950
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-01-31"
+     },
+     {
+      "from": "2027-02-21",
+      "to": "2027-07-11"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1261861",
+   "pricing": {
+    "monthly": 2000,
+    "deposit": 2000,
+    "admin_fee": 2000
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2026-12-21"
+     },
+     {
+      "from": "2027-01-03",
+      "to": "2027-02-27"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1263544",
+   "pricing": {
+    "monthly": 2000,
+    "deposit": 2000,
+    "admin_fee": 2000
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-01-31"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1270577",
+   "pricing": {
+    "monthly": 2400,
+    "deposit": 2400,
+    "admin_fee": 2400
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-15"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1270614",
+   "pricing": {
+    "monthly": 2300,
+    "deposit": 2300,
+    "admin_fee": 2300
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-16"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1270615",
+   "pricing": {
+    "monthly": 2100,
+    "deposit": 2100,
+    "admin_fee": 2100
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-16"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1270616",
+   "pricing": {
+    "monthly": 2500,
+    "deposit": 2500,
+    "admin_fee": 2500
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-15"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1271049",
+   "pricing": {
+    "monthly": 2200,
+    "deposit": 2200,
+    "admin_fee": 2200
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-16"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1271050",
+   "pricing": {
+    "monthly": 2500,
+    "deposit": 2500,
+    "admin_fee": 2500
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2026-12-17"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1271051",
+   "pricing": {
+    "monthly": 2000,
+    "deposit": 2000,
+    "admin_fee": 2000
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-16"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1277364",
+   "pricing": {
+    "monthly": 2300,
+    "deposit": 2300,
+    "admin_fee": 2300
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-15"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1277365",
+   "pricing": {
+    "monthly": 2200,
+    "deposit": 2200,
+    "admin_fee": 2200
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-01-31"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1277366",
+   "pricing": {
+    "monthly": 2500,
+    "deposit": 2500,
+    "admin_fee": 2500
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-28"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1278792",
+   "pricing": {
+    "monthly": 2600,
+    "deposit": 2600,
+    "admin_fee": 2600
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-15"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1278793",
+   "pricing": {
+    "monthly": 2600,
+    "deposit": 2600,
+    "admin_fee": 2600
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-15"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1279791",
+   "pricing": {
+    "monthly": 2650,
+    "deposit": 2650,
+    "admin_fee": 2650
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-06-30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1279792",
+   "pricing": {
+    "monthly": 2650,
+    "deposit": 2650,
+    "admin_fee": 2650
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-06-30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1284252",
+   "pricing": {
+    "monthly": 2400,
+    "deposit": 2400,
+    "admin_fee": 2400
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-15"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1284253",
+   "pricing": {
+    "monthly": 2600,
+    "deposit": 2600,
+    "admin_fee": 2600
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-15"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1295472",
+   "pricing": {
+    "monthly": 2300,
+    "deposit": 2300,
+    "admin_fee": 2300
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-22"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1295473",
+   "pricing": {
+    "monthly": 2300,
+    "deposit": 2300,
+    "admin_fee": 2300
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-06-30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1295474",
+   "pricing": {
+    "monthly": 2000,
+    "deposit": 2000,
+    "admin_fee": 2000
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-06-30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1301792",
+   "pricing": {
+    "monthly": 2500,
+    "deposit": 2500,
+    "admin_fee": 2500
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-15"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1301793",
+   "pricing": {
+    "monthly": 2000,
+    "deposit": 2000,
+    "admin_fee": 2000
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-15"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1301794",
+   "pricing": {
+    "monthly": 2000,
+    "deposit": 2000,
+    "admin_fee": 2000
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-28"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1318009",
+   "pricing": {
+    "monthly": 2000,
+    "deposit": 2000,
+    "admin_fee": 2000
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-28"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1318010",
+   "pricing": {
+    "monthly": 2500,
+    "deposit": 2500,
+    "admin_fee": 2500
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-15"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1318011",
+   "pricing": {
+    "monthly": 2000,
+    "deposit": 2000,
+    "admin_fee": 2000
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-15"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1321277",
+   "pricing": {
+    "monthly": 2400,
+    "deposit": 2400,
+    "admin_fee": 2400
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-14"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1321278",
+   "pricing": {
+    "monthly": 2100,
+    "deposit": 2100,
+    "admin_fee": 2100
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-28"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1321279",
+   "pricing": {
+    "monthly": 2400,
+    "deposit": 2400,
+    "admin_fee": 2400
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-01-31"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1321280",
+   "pricing": {
+    "monthly": 2400,
+    "deposit": 2400,
+    "admin_fee": 2400
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-28"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1349352",
+   "pricing": {
+    "monthly": 2600,
+    "deposit": 2600,
+    "admin_fee": 2600
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-01-31"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1349353",
+   "pricing": {
+    "monthly": 2500,
+    "deposit": 2500,
+    "admin_fee": 2500
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-01-31"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1411123",
+   "pricing": {
+    "monthly": 2300,
+    "deposit": 2300,
+    "admin_fee": 2300
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-07-31"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1411124",
+   "pricing": {
+    "monthly": 2000,
+    "deposit": 2000,
+    "admin_fee": 2000
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-15"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1411125",
+   "pricing": {
+    "monthly": 2400,
+    "deposit": 2400,
+    "admin_fee": 2400
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-06-30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1413804",
+   "pricing": {
+    "monthly": 2200,
+    "deposit": 2200,
+    "admin_fee": 2200
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-07-31"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1413805",
+   "pricing": {
+    "monthly": 2000,
+    "deposit": 2000,
+    "admin_fee": 2000
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-01-31"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1413806",
+   "pricing": {
+    "monthly": 2200,
+    "deposit": 2200,
+    "admin_fee": 2200
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-13"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1413807",
+   "pricing": {
+    "monthly": 2400,
+    "deposit": 2400,
+    "admin_fee": 2400
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-06-30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1427591",
+   "pricing": {
+    "monthly": 2400,
+    "deposit": 2400,
+    "admin_fee": 2400
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-28"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1427592",
+   "pricing": {
+    "monthly": 2100,
+    "deposit": 2100,
+    "admin_fee": 2100
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-01-31"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1427593",
+   "pricing": {
+    "monthly": 2000,
+    "deposit": 2000,
+    "admin_fee": 2000
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-28"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1427594",
+   "pricing": {
+    "monthly": 2200,
+    "deposit": 2200,
+    "admin_fee": 2200
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-28"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1477546",
+   "pricing": {
+    "monthly": 4500,
+    "deposit": 4500,
+    "admin_fee": 0
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-03-03"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1481045",
+   "pricing": {
+    "monthly": 2100,
+    "deposit": 2100,
+    "admin_fee": 2100
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-09-15"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1481046",
+   "pricing": {
+    "monthly": 2100,
+    "deposit": 2100,
+    "admin_fee": 2100
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-15"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1481047",
+   "pricing": {
+    "monthly": 2000,
+    "deposit": 2000,
+    "admin_fee": 2000
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-15"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1481048",
+   "pricing": {
+    "monthly": 2600,
+    "deposit": 2600,
+    "admin_fee": 2600
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-15"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1490678",
+   "pricing": {
+    "monthly": 2000,
+    "deposit": 2000,
+    "admin_fee": 2000
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-18",
+      "to": "2027-02-01"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1490679",
+   "pricing": {
+    "monthly": 2000,
+    "deposit": 2000,
+    "admin_fee": 2000
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-01-20"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1490680",
+   "pricing": {
+    "monthly": 2000,
+    "deposit": 2000,
+    "admin_fee": 2000
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2026-12-20"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1490681",
+   "pricing": {
+    "monthly": 2000,
+    "deposit": 2000,
+    "admin_fee": 2000
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-07"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1490682",
+   "pricing": {
+    "monthly": 2000,
+    "deposit": 2000,
+    "admin_fee": 2000
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-18",
+      "to": "2027-06-30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1492561",
+   "pricing": {
+    "monthly": 2500,
+    "deposit": 2500,
+    "admin_fee": 2500
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-01-31"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1492562",
+   "pricing": {
+    "monthly": 2500,
+    "deposit": 2500,
+    "admin_fee": 2500
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-01-31"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1501168",
+   "pricing": {
+    "monthly": 2500,
+    "deposit": 2500,
+    "admin_fee": 2500
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-07-15"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1501169",
+   "pricing": {
+    "monthly": 2600,
+    "deposit": 2600,
+    "admin_fee": 2600
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-06-30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1501170",
+   "pricing": {
+    "monthly": 2600,
+    "deposit": 2600,
+    "admin_fee": 2600
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-06-30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1501172",
+   "pricing": {
+    "monthly": 2200,
+    "deposit": 2200,
+    "admin_fee": 2200
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-15"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1501173",
+   "pricing": {
+    "monthly": 2200,
+    "deposit": 2200,
+    "admin_fee": 2200
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-15"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1501174",
+   "pricing": {
+    "monthly": 2600,
+    "deposit": 2600,
+    "admin_fee": 2600
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-06-30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1518106",
+   "pricing": {
+    "monthly": 4200,
+    "deposit": 4200,
+    "admin_fee": 4200
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-06-30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1518107",
+   "pricing": {
+    "monthly": 4200,
+    "deposit": 4200,
+    "admin_fee": 4200
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-27"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1518108",
+   "pricing": {
+    "monthly": 3400,
+    "deposit": 3400,
+    "admin_fee": 3400
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-07"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1528045",
+   "pricing": {
+    "monthly": 2500,
+    "deposit": 2500,
+    "admin_fee": 2500
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-06-30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1528046",
+   "pricing": {
+    "monthly": 2600,
+    "deposit": 2600,
+    "admin_fee": 2600
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-06-30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1528047",
+   "pricing": {
+    "monthly": 2400,
+    "deposit": 2400,
+    "admin_fee": 2400
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-06-30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1603157",
+   "pricing": {
+    "monthly": 4200,
+    "deposit": 4200,
+    "admin_fee": 4200
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-28"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1603168",
+   "pricing": {
+    "monthly": 4500,
+    "deposit": 4500,
+    "admin_fee": 4500
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-06-30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1604654",
+   "pricing": {
+    "monthly": 4200,
+    "deposit": 4200,
+    "admin_fee": 4200
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-01-02"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1641346",
+   "pricing": {
+    "monthly": 2500,
+    "deposit": 2500,
+    "admin_fee": 2500
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-15"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1641347",
+   "pricing": {
+    "monthly": 2500,
+    "deposit": 2500,
+    "admin_fee": 2500
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-15"
+     }
+    ]
+   }
+  },
+  {
+   "id": "1641348",
+   "pricing": {
+    "monthly": 2500,
+    "deposit": 2500,
+    "admin_fee": 2500
+   },
+   "availabilities": {
+    "occupancies": [
+     {
+      "from": "2026-12-08",
+      "to": "2027-02-14"
+     }
+    ]
+   }
+  }
+ ]
+}

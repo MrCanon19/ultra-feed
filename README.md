@@ -4,7 +4,17 @@ Plik JSON z wolnymi terminami i cenami pokoi Ultra, liczony co godzinę prosto z
 
 - **Adres feedu Uniplaces:** https://mrcanon19.github.io/ultra-feed/uniplaces.json
 - **Uniplaces:** mail z adresem wysłany na key@uniplaces.com 07.12.2026 10:20 (konto najem); czekamy, aż podepną.
-- **Spotahome:** jeszcze nie. Hollie 08.12: jest wersja skrócona („compressed”), tylko kalendarz i ceny, bez tytułów i zdjęć; ogłoszeń spoza feedu nie rusza. Czekamy na jej format (nie ma go w PDF-ie od Hollie ani publicznie); potem dopisujemy `spotahome.json`, wysyłamy jej link, a ich zespół wdraża to w kilka dni.
+- **Adres feedu Spotahome:** https://mrcanon19.github.io/ultra-feed/spotahome.json (wersja „compressed”: cena, kaucja, opłata administracyjna, zajętość; 153 pokoje, walidator Spotahome 08.12: bez błędów).
+- **Spotahome:** link do wysłania Hollie; ich zespół wdraża go w kilka dni. Feed compressed niczego nie tworzy ani nie zdejmuje, tylko nadpisuje ceny i kalendarz istniejących ogłoszeń. Opis formatu: `../spotahome-compressed-feed-wymagania.pdf` (poza tym repo).
+
+## Spotahome: co trzeba wiedzieć
+
+- Wysyłamy tylko pokoje z `spotahome-pokoje.json`: id pokoju w SON → numer pokoju na Spotahome (ten z linku iCal w arkuszu Ani, zakładka „Ical synch.”). **Nowe ogłoszenie na Spotahome = nowy wpis w tym pliku**, inaczej feed go nie aktualizuje.
+- Po włączeniu feed co godzinę nadpisuje na Spotahome cenę, kaucję i opłatę administracyjną. Zmiana zrobiona ręcznie w panelu Spotahome zniknie, więc ceny zmieniamy w SON.
+- Kaucja = kaucja z SON (dziś wszędzie 1 czynsz). Brak kaucji w pliku skasowałby ją na Spotahome, dlatego cała sekcja `pricing` idzie zawsze.
+- Opłata administracyjna: Spotahome przyjmuje tylko stałą kwotę, więc liczymy procent czynszu z SON: domyślnie 100%, wyjątki w `oplata_procent` (Mikołajczyka 19/8 i Rechniewskiego 3/3: 50%, Olbrachta 17/44: 0%). Decyzja Michała 08.12.2026, także dla trzech całych mieszkań, które miały opłatę od wartości umowy (Zgoda 12/200, Zgoda 13/12, Złota 11/56).
+- Długości pobytu (`stay`) nie wysyłamy, więc minimum 30 dni ustawione na Spotahome zostaje.
+- Zajętość: `occupancies` z rezerwacji SON; pokój wolny od dziś → `available_from`; remont albo blokada → `available_from: null`.
 
 ## Skąd są dane
 
@@ -22,15 +32,16 @@ Plik JSON z wolnymi terminami i cenami pokoi Ultra, liczony co godzinę prosto z
 ## Jak działa
 
 - **Co godzinę (o :17) uruchamia go n8n na Mikrusie** (workflow „Ultra: feed platform co godzinę (GitHub)”, wywołanie `workflow_dispatch` tokenem ograniczonym do tego repo), bo harmonogram GitHuba w tym repo nie ruszył ani razu 07.12.2026. Harmonogram w `feed.yml` zostaje jako drugi tor.
-- GitHub Actions (`.github/workflows/feed.yml`): `generuj.py` → `docs/uniplaces.json` → commit tylko przy zmianie danych → GitHub Pages.
+- GitHub Actions (`.github/workflows/feed.yml`): `generuj.py` → `docs/uniplaces.json` i `docs/spotahome.json` → commit tylko przy zmianie danych → GitHub Pages.
 - Błąd w n8n = alert na Telegramie (grupa „Alerty n8n”).
-- Bezpiecznik: gdy SON zwróci mniej niż 90% pokoi z poprzedniego feedu albo nie odpowie, workflow kończy się błędem i zostaje poprzedni plik (GitHub wysyła wtedy maila).
+- Bezpiecznik: gdy SON zwróci mniej niż 90% pokoi z poprzedniego feedu (albo mniej niż 90% pokoi z `spotahome-pokoje.json`) lub nie odpowie, workflow kończy się błędem i zostają poprzednie pliki (GitHub wysyła wtedy maila).
 - Ochrona harmonogramu: każde uruchomienie włącza workflow przez API, bo GitHub wyłącza harmonogram w publicznym repo po 60 dniach bez aktywności.
 - Token SON: sekret repo `SON_TOKEN` (ten sam co `son-api-token` w Keychain).
 
 ## Ręcznie
 
 ```bash
+export SSL_CERT_FILE=$(python3 -c "import certifi;print(certifi.where())")                      # lokalny Python z python.org nie ma certyfikatów
 SON_TOKEN=$(security find-generic-password -s "son-api-token" -w) python3 generuj.py           # zapis do docs/
 SON_TOKEN=$(security find-generic-password -s "son-api-token" -w) python3 generuj.py --sucho   # tylko podgląd
 gh workflow run feed.yml -R MrCanon19/ultra-feed                                               # wymuś przebieg na GitHubie
@@ -38,10 +49,10 @@ gh workflow run feed.yml -R MrCanon19/ultra-feed                                
 
 ## TL;DR
 
-- Feed Uniplaces: https://mrcanon19.github.io/ultra-feed/uniplaces.json, co godzinę z SON.
+- Feed Uniplaces: https://mrcanon19.github.io/ultra-feed/uniplaces.json, Spotahome: https://mrcanon19.github.io/ultra-feed/spotahome.json; oba co godzinę z SON.
 - Dane: pokoje, ceny, kaucje i rezerwacje z SON; bez archiwalnych, bez ceny i z `pomin.json`.
 - Wyłączenie mieszkania = wpis w `pomin.json`.
 - Uruchamia n8n co godzinę (o :17); awaria SON albo nagły spadek liczby pokoi = błąd workflow, zostaje stary plik, mail od GitHuba.
-- Uniplaces dostał adres 07.12; Hollie (Spotahome) dostała pytania 07.12, czekamy (SON nie ma zdjęć ani współrzędnych).
+- Uniplaces dostał adres 07.12; Spotahome: wersja compressed gotowa 08.12, nowe ogłoszenie = wpis w `spotahome-pokoje.json`, ceny zmieniamy w SON (panel Spotahome zostanie nadpisany).
 - Całość mieszkania i jego pokoje blokują się wzajemnie.
 - Po końcu pracy w SON (najpóźniej 15.12.2026) sprawdzić, czy `SON_TOKEN` nadal działa; token GitHuba dla n8n wygasa 07.12.2027 (przypomnienie w Kalendarzu 30.11.2027).

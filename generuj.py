@@ -157,22 +157,70 @@ def main():
     if stary and len(pokoje) < MIN_UDZIAL_POKOI * len(stary["listings"]):
         sys.exit(f"STOP: {len(pokoje)} pokoi zamiast {len(stary['listings'])}; nie publikuję niepełnego feedu")
     print(f"Pokoje: {len(pokoje)}, wolne od dziś: {sum(p['available_from'] == dzis.isoformat() for p in pokoje)}")
-    if stary and stary["listings"] == pokoje:
-        print("Bez zmian w danych, plik zostaje.")
-        return
-    feed = {
-        "provider": "Ultra Rooms",
-        "source": "SON (System Obsługi Najmu)",
-        "integration_type": "availabilities_and_price",
-        "updated_at": datetime.now(timezone.utc).replace(microsecond=0).isoformat(),
-        "listings": pokoje,
-    }
+
+    mapa = json.loads((Path(__file__).parent / "spotahome-pokoje.json").read_text())
+    spota, braki = spotahome(pokoje, mapa)
+    for b in braki:
+        print(f"UWAGA Spotahome: {b}")
+    if len(spota) < MIN_UDZIAL_POKOI * len(mapa["pokoje"]):
+        sys.exit(f"STOP: Spotahome {len(spota)} z {len(mapa['pokoje'])} pokoi; nie publikuję niepełnego feedu")
+    print(f"Spotahome: {len(spota)} pokoi")
+
     if sucho:
-        print(json.dumps(feed, ensure_ascii=False, indent=1)[:3000])
+        print(json.dumps(pokoje[:2], ensure_ascii=False, indent=1))
+        print(json.dumps(spota[:2], ensure_ascii=False, indent=1))
         return
     WYJSCIE.mkdir(exist_ok=True)
-    plik.write_text(json.dumps(feed, ensure_ascii=False, indent=1) + "\n")
-    print(f"Zapisano {plik}")
+    if stary and stary["listings"] == pokoje:
+        print("Uniplaces: bez zmian w danych, plik zostaje.")
+    else:
+        feed = {
+            "provider": "Ultra Rooms",
+            "source": "SON (System Obsługi Najmu)",
+            "integration_type": "availabilities_and_price",
+            "updated_at": datetime.now(timezone.utc).replace(microsecond=0).isoformat(),
+            "listings": pokoje,
+        }
+        plik.write_text(json.dumps(feed, ensure_ascii=False, indent=1) + "\n")
+        print(f"Zapisano {plik}")
+    # Spotahome (compressed): obiekt z jednym kluczem "properties", bez znacznika czasu, więc plik zmienia się tylko z danymi
+    plik_s = WYJSCIE / "spotahome.json"
+    tresc = json.dumps({"properties": spota}, ensure_ascii=False, indent=1) + "\n"
+    if plik_s.exists() and plik_s.read_text() == tresc:
+        print("Spotahome: bez zmian w danych, plik zostaje.")
+    else:
+        plik_s.write_text(tresc)
+        print(f"Zapisano {plik_s}")
+
+
+def spotahome(pokoje, mapa):
+    """Feed compressed Spotahome: tylko pokoje z spotahome-pokoje.json, id = numer pokoju na Spotahome.
+    Cała sekcja pricing za każdym razem (brak kaucji w pliku kasuje ją na Spotahome)."""
+    po_id = {p["listing_reference_id"]: p for p in pokoje}
+    wynik, braki = [], []
+    for son_id, m in mapa["pokoje"].items():
+        p = po_id.get(son_id)
+        if not p:
+            braki.append(f"{m['opis']} (SON {son_id}) nie ma w danych z SON (archiwum, brak ceny albo pomin.json)")
+            continue
+        procent = mapa["oplata_procent"].get(son_id, mapa["oplata_procent_domyslnie"])
+        if p["available_from"] is None:  # remont, blokada albo zajęty przez cały horyzont
+            dostepnosc = {"available_from": None}
+        elif p["blocked_periods"]:
+            dostepnosc = {"occupancies": p["blocked_periods"]}
+        else:
+            dostepnosc = {"available_from": p["available_from"]}
+        wynik.append({
+            "id": m["spotahome_id"],
+            "pricing": {
+                "monthly": p["rents"],
+                "deposit": (p["deposit"] or {}).get("value"),
+                "admin_fee": round(p["rents"] * procent / 100),
+            },
+            "availabilities": dostepnosc,
+        })
+    wynik.sort(key=lambda x: int(x["id"]))
+    return wynik, braki
 
 
 if __name__ == "__main__":

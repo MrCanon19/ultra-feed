@@ -1,0 +1,634 @@
+{
+ "_opis": "Pokoje SON wysyłane do Spotahome (feed compressed: cena, kaucja, opłata administracyjna, zajętość). Klucz = id pokoju w SON, spotahome_id = numer pokoju na Spotahome (z linku iCal w arkuszu Ani, zakładka 'Ical synch.'). Nowe ogłoszenie na Spotahome = nowy wpis tutaj. Opłata administracyjna = procent czynszu z SON jako stała kwota: domyślnie 100, wyjątki w 'oplata_procent' (Michał 08.12.2026).",
+ "oplata_procent_domyslnie": 100,
+ "oplata_procent": {
+  "17": 50,
+  "18": 50,
+  "19": 50,
+  "20": 50,
+  "21": 50,
+  "22": 50,
+  "28": 50,
+  "29": 50,
+  "30": 50,
+  "31": 50,
+  "32": 50,
+  "33": 50,
+  "34": 50,
+  "77": 0
+ },
+ "pokoje": {
+  "6": {
+   "spotahome_id": "854115",
+   "opis": "Opaczewska 39 m 21 pok. 1"
+  },
+  "7": {
+   "spotahome_id": "854116",
+   "opis": "Opaczewska 39 m 21 pok. 2"
+  },
+  "8": {
+   "spotahome_id": "854117",
+   "opis": "Opaczewska 39 m 21 pok. 3"
+  },
+  "9": {
+   "spotahome_id": "854118",
+   "opis": "Opaczewska 39 m 21 pok. 4"
+  },
+  "10": {
+   "spotahome_id": "854119",
+   "opis": "Opaczewska 39 m 21 pok. 5"
+  },
+  "11": {
+   "spotahome_id": "854120",
+   "opis": "Opaczewska 39 m 21 pok. 6"
+  },
+  "17": {
+   "spotahome_id": "863849",
+   "opis": "Rechniewskiego 3 m 3 pok. 1"
+  },
+  "18": {
+   "spotahome_id": "863850",
+   "opis": "Rechniewskiego 3 m 3 pok. 2"
+  },
+  "19": {
+   "spotahome_id": "863851",
+   "opis": "Rechniewskiego 3 m 3 pok. 3"
+  },
+  "20": {
+   "spotahome_id": "863852",
+   "opis": "Rechniewskiego 3 m 3 pok. 4"
+  },
+  "21": {
+   "spotahome_id": "863853",
+   "opis": "Rechniewskiego 3 m 3 pok. 5"
+  },
+  "22": {
+   "spotahome_id": "863854",
+   "opis": "Rechniewskiego 3 m 3 pok. 6"
+  },
+  "23": {
+   "spotahome_id": "863871",
+   "opis": "Tamka 14 m 9 pok. 1"
+  },
+  "24": {
+   "spotahome_id": "863872",
+   "opis": "Tamka 14 m 9 pok. 2"
+  },
+  "25": {
+   "spotahome_id": "863873",
+   "opis": "Tamka 14 m 9 pok. 3"
+  },
+  "26": {
+   "spotahome_id": "863874",
+   "opis": "Tamka 14 m 9 pok. 4"
+  },
+  "27": {
+   "spotahome_id": "933319",
+   "opis": "Tamka 14 m 9 pok. 5"
+  },
+  "28": {
+   "spotahome_id": "854107",
+   "opis": "Mikołajczyka 19 m 8 pok. 1"
+  },
+  "29": {
+   "spotahome_id": "854108",
+   "opis": "Mikołajczyka 19 m 8 pok. 2"
+  },
+  "30": {
+   "spotahome_id": "854109",
+   "opis": "Mikołajczyka 19 m 8 pok. 3"
+  },
+  "31": {
+   "spotahome_id": "854110",
+   "opis": "Mikołajczyka 19 m 8 pok. 4"
+  },
+  "32": {
+   "spotahome_id": "854111",
+   "opis": "Mikołajczyka 19 m 8 pok. 5"
+  },
+  "33": {
+   "spotahome_id": "854112",
+   "opis": "Mikołajczyka 19 m 8 pok. 6"
+  },
+  "34": {
+   "spotahome_id": "854113",
+   "opis": "Mikołajczyka 19 m 8 pok. 7"
+  },
+  "35": {
+   "spotahome_id": "1279791",
+   "opis": "Emilii Plater 27 m 39 pok. 1"
+  },
+  "36": {
+   "spotahome_id": "1279792",
+   "opis": "Emilii Plater 27 m 39 pok. 2"
+  },
+  "37": {
+   "spotahome_id": "1349352",
+   "opis": "Grzybowska 6/10 m 202 pok. 1"
+  },
+  "38": {
+   "spotahome_id": "1349353",
+   "opis": "Grzybowska 6/10 m 202 pok. 2"
+  },
+  "41": {
+   "spotahome_id": "1252431",
+   "opis": "Pereca 13/19 m 1501 pok. 1"
+  },
+  "42": {
+   "spotahome_id": "1252432",
+   "opis": "Pereca 13/19 m 1501 pok. 2"
+  },
+  "43": {
+   "spotahome_id": "1252433",
+   "opis": "Pereca 13/19 m 1501 pok. 3"
+  },
+  "44": {
+   "spotahome_id": "1252422",
+   "opis": "Waliców 20 m 1520 pok. 1"
+  },
+  "45": {
+   "spotahome_id": "1252423",
+   "opis": "Waliców 20 m 1520 pok. 2"
+  },
+  "46": {
+   "spotahome_id": "1252424",
+   "opis": "Waliców 20 m 1520 pok. 3"
+  },
+  "48": {
+   "spotahome_id": "1252462",
+   "opis": "Zgoda 12 m 54 pok. 2"
+  },
+  "49": {
+   "spotahome_id": "1252452",
+   "opis": "Brożka 2A m 40 pok. 1"
+  },
+  "50": {
+   "spotahome_id": "1252453",
+   "opis": "Brożka 2A m 40 pok. 2"
+  },
+  "52": {
+   "spotahome_id": "1252449",
+   "opis": "Aleja Solidarności 159 m 21 pok. 1"
+  },
+  "53": {
+   "spotahome_id": "1252450",
+   "opis": "Aleja Solidarności 159 m 21 pok. 2"
+  },
+  "54": {
+   "spotahome_id": "1270577",
+   "opis": "Aleja Solidarności 159 m 21 pok. 3"
+  },
+  "55": {
+   "spotahome_id": "1261855",
+   "opis": "Ogrodowa 32 m 77 pok. 1"
+  },
+  "56": {
+   "spotahome_id": "1261856",
+   "opis": "Ogrodowa 32 m 77 pok. 2"
+  },
+  "57": {
+   "spotahome_id": "1261857",
+   "opis": "Ogrodowa 32 m 77 pok. 3"
+  },
+  "58": {
+   "spotahome_id": "1261859",
+   "opis": "Waliców 20 m 1202 pok. 1"
+  },
+  "59": {
+   "spotahome_id": "1261860",
+   "opis": "Waliców 20 m 1202 pok. 2"
+  },
+  "60": {
+   "spotahome_id": "1261861",
+   "opis": "Waliców 20 m 1202 pok. 3"
+  },
+  "61": {
+   "spotahome_id": "1263544",
+   "opis": "Waliców 20 m 1202 pok. 4"
+  },
+  "62": {
+   "spotahome_id": "1270614",
+   "opis": "Grzybowska 5 m 216 pok. 1"
+  },
+  "63": {
+   "spotahome_id": "1270615",
+   "opis": "Grzybowska 5 m 216 pok. 2"
+  },
+  "64": {
+   "spotahome_id": "1270616",
+   "opis": "Grzybowska 5 m 216 pok. 3"
+  },
+  "65": {
+   "spotahome_id": "1271049",
+   "opis": "Skwer Wyszyńskiego 4 m 10 pok. 1"
+  },
+  "66": {
+   "spotahome_id": "1271050",
+   "opis": "Skwer Wyszyńskiego 4 m 10 pok. 2"
+  },
+  "67": {
+   "spotahome_id": "1271051",
+   "opis": "Skwer Wyszyńskiego 4 m 10 pok. 3"
+  },
+  "68": {
+   "spotahome_id": "1277364",
+   "opis": "Prosta 2/14 m 62 pok. 1"
+  },
+  "69": {
+   "spotahome_id": "1277365",
+   "opis": "Prosta 2/14 m 62 pok. 2"
+  },
+  "70": {
+   "spotahome_id": "1277366",
+   "opis": "Prosta 2/14 m 62 pok. 3"
+  },
+  "71": {
+   "spotahome_id": "863844",
+   "opis": "Puszczyka 3 m 1 pok. 1"
+  },
+  "72": {
+   "spotahome_id": "863845",
+   "opis": "Puszczyka 3 m 1 pok. 2"
+  },
+  "73": {
+   "spotahome_id": "863846",
+   "opis": "Puszczyka 3 m 1 pok. 3"
+  },
+  "74": {
+   "spotahome_id": "1284252",
+   "opis": "Blaszana 2 m 27 pok. 1"
+  },
+  "75": {
+   "spotahome_id": "1284253",
+   "opis": "Blaszana 2 m 27 pok. 2"
+  },
+  "77": {
+   "spotahome_id": "1477546",
+   "opis": "Olbrachta 17 m 44 pok. C"
+  },
+  "79": {
+   "spotahome_id": "1295472",
+   "opis": "Szlak 53 m 7 Kraków pok. 2"
+  },
+  "80": {
+   "spotahome_id": "1295473",
+   "opis": "Szlak 53 m 7 Kraków pok. 3"
+  },
+  "81": {
+   "spotahome_id": "1301792",
+   "opis": "Chłodna 2/18 m 28 pok. 1"
+  },
+  "82": {
+   "spotahome_id": "1301793",
+   "opis": "Chłodna 2/18 m 28 pok. 2"
+  },
+  "83": {
+   "spotahome_id": "1301794",
+   "opis": "Chłodna 2/18 m 28 pok. 3"
+  },
+  "84": {
+   "spotahome_id": "1321277",
+   "opis": "Aleja Solidarności 92 m 6 pok. 1"
+  },
+  "85": {
+   "spotahome_id": "1321278",
+   "opis": "Aleja Solidarności 92 m 6 pok. 2"
+  },
+  "86": {
+   "spotahome_id": "1321279",
+   "opis": "Aleja Solidarności 92 m 6 pok. 3"
+  },
+  "88": {
+   "spotahome_id": "1321280",
+   "opis": "Aleja Solidarności 92 m 6 pok. 4"
+  },
+  "89": {
+   "spotahome_id": "1318009",
+   "opis": "Międzynarodowa 60 m 13 pok. 1"
+  },
+  "90": {
+   "spotahome_id": "1318010",
+   "opis": "Międzynarodowa 60 m 13 pok. 2"
+  },
+  "91": {
+   "spotahome_id": "1318011",
+   "opis": "Międzynarodowa 60 m 13 pok. 3"
+  },
+  "92": {
+   "spotahome_id": "1411123",
+   "opis": "Ogrodowa 43 m 6 pok. 1"
+  },
+  "93": {
+   "spotahome_id": "1411124",
+   "opis": "Ogrodowa 43 m 6 pok. 2"
+  },
+  "94": {
+   "spotahome_id": "1411125",
+   "opis": "Ogrodowa 43 m 6 pok. 3"
+  },
+  "95": {
+   "spotahome_id": "1427591",
+   "opis": "Armii Ludowej 4 m 9 pok. 1"
+  },
+  "96": {
+   "spotahome_id": "1427592",
+   "opis": "Armii Ludowej 4 m 9 pok. 2"
+  },
+  "97": {
+   "spotahome_id": "1427593",
+   "opis": "Armii Ludowej 4 m 9 pok. 3"
+  },
+  "98": {
+   "spotahome_id": "1427594",
+   "opis": "Armii Ludowej 4 m 9 pok. 4"
+  },
+  "99": {
+   "spotahome_id": "1413804",
+   "opis": "Plac na Rozdrożu 3 m 4 pok. 1"
+  },
+  "100": {
+   "spotahome_id": "1413805",
+   "opis": "Plac na Rozdrożu 3 m 4 pok. 2"
+  },
+  "101": {
+   "spotahome_id": "1413806",
+   "opis": "Plac na Rozdrożu 3 m 4 pok. 3"
+  },
+  "102": {
+   "spotahome_id": "1413807",
+   "opis": "Plac na Rozdrożu 3 m 4 pok. 4"
+  },
+  "103": {
+   "spotahome_id": "785630",
+   "opis": "Grzybowska 9 m 114 pok. 1"
+  },
+  "104": {
+   "spotahome_id": "785631",
+   "opis": "Grzybowska 9 m 114 pok. 2"
+  },
+  "105": {
+   "spotahome_id": "785632",
+   "opis": "Grzybowska 9 m 114 pok. 3"
+  },
+  "106": {
+   "spotahome_id": "782284",
+   "opis": "Aleja Solidarności 161 m 119 pok. 1"
+  },
+  "107": {
+   "spotahome_id": "782285",
+   "opis": "Aleja Solidarności 161 m 119 pok. 2"
+  },
+  "108": {
+   "spotahome_id": "782286",
+   "opis": "Aleja Solidarności 161 m 119 pok. 3"
+  },
+  "109": {
+   "spotahome_id": "782287",
+   "opis": "Aleja Solidarności 161 m 119 pok. 4"
+  },
+  "110": {
+   "spotahome_id": "782280",
+   "opis": "Aleja Niepodległości 118 m 9 pok. 1"
+  },
+  "111": {
+   "spotahome_id": "782281",
+   "opis": "Aleja Niepodległości 118 m 9 pok. 2"
+  },
+  "112": {
+   "spotahome_id": "782282",
+   "opis": "Aleja Niepodległości 118 m 9 pok. 3"
+  },
+  "113": {
+   "spotahome_id": "787280",
+   "opis": "Pereca 13/19 m 1415 pok. 1"
+  },
+  "114": {
+   "spotahome_id": "787281",
+   "opis": "Pereca 13/19 m 1415 pok. 2"
+  },
+  "115": {
+   "spotahome_id": "787282",
+   "opis": "Pereca 13/19 m 1415 pok. 3"
+  },
+  "116": {
+   "spotahome_id": "854142",
+   "opis": "Puławska 31 m 10 pok. 1"
+  },
+  "117": {
+   "spotahome_id": "854143",
+   "opis": "Puławska 31 m 10 pok. 2"
+  },
+  "118": {
+   "spotahome_id": "854144",
+   "opis": "Puławska 31 m 10 pok. 3"
+  },
+  "119": {
+   "spotahome_id": "854145",
+   "opis": "Puławska 31 m 10 pok. 4"
+  },
+  "120": {
+   "spotahome_id": "1278792",
+   "opis": "Twarda 38/40 m 3 pok. 1"
+  },
+  "121": {
+   "spotahome_id": "1278793",
+   "opis": "Twarda 38/40 m 3 pok. 2"
+  },
+  "122": {
+   "spotahome_id": "785618",
+   "opis": "Grójecka 116 m 24 pok. 1"
+  },
+  "123": {
+   "spotahome_id": "785619",
+   "opis": "Grójecka 116 m 24 pok. 2"
+  },
+  "124": {
+   "spotahome_id": "785620",
+   "opis": "Grójecka 116 m 24 pok. 3"
+  },
+  "125": {
+   "spotahome_id": "785599",
+   "opis": "Czapelska 26 m 3 (U) pok. 1"
+  },
+  "126": {
+   "spotahome_id": "785600",
+   "opis": "Czapelska 26 m 3 (U) pok. 2"
+  },
+  "127": {
+   "spotahome_id": "785601",
+   "opis": "Czapelska 26 m 3 (U) pok. 3"
+  },
+  "128": {
+   "spotahome_id": "785602",
+   "opis": "Czapelska 26 m 3 (U) pok. 4"
+  },
+  "129": {
+   "spotahome_id": "785603",
+   "opis": "Czapelska 26 m 3 (U) pok. 5"
+  },
+  "130": {
+   "spotahome_id": "785604",
+   "opis": "Czapelska 26 m 3 (U) pok. 6"
+  },
+  "131": {
+   "spotahome_id": "1241310",
+   "opis": "Chłodna 2/18 m 22 pok. 1"
+  },
+  "132": {
+   "spotahome_id": "1241311",
+   "opis": "Chłodna 2/18 m 22 pok. 2"
+  },
+  "133": {
+   "spotahome_id": "1241312",
+   "opis": "Chłodna 2/18 m 22 pok. 3"
+  },
+  "134": {
+   "spotahome_id": "854122",
+   "opis": "Pawińskiego 10 m 19 pok. 1"
+  },
+  "135": {
+   "spotahome_id": "854123",
+   "opis": "Pawińskiego 10 m 19 pok. 2"
+  },
+  "136": {
+   "spotahome_id": "854124",
+   "opis": "Pawińskiego 10 m 19 pok. 3"
+  },
+  "137": {
+   "spotahome_id": "854125",
+   "opis": "Pawińskiego 10 m 19 pok. 4"
+  },
+  "138": {
+   "spotahome_id": "810151",
+   "opis": "Śliska 10 m 45 pok. 1"
+  },
+  "139": {
+   "spotahome_id": "810152",
+   "opis": "Śliska 10 m 45 pok. 2"
+  },
+  "143": {
+   "spotahome_id": "1490678",
+   "opis": "Aleja Solidarności 129/131 m 120 pok. 1"
+  },
+  "144": {
+   "spotahome_id": "1490679",
+   "opis": "Aleja Solidarności 129/131 m 120 pok. 2"
+  },
+  "145": {
+   "spotahome_id": "1490680",
+   "opis": "Aleja Solidarności 129/131 m 120 pok. 3"
+  },
+  "146": {
+   "spotahome_id": "1490681",
+   "opis": "Aleja Solidarności 129/131 m 120 pok. 4"
+  },
+  "147": {
+   "spotahome_id": "1490682",
+   "opis": "Aleja Solidarności 129/131 m 120 pok. 5"
+  },
+  "148": {
+   "spotahome_id": "1481045",
+   "opis": "Prosta 2/14 m 151 pok. 1"
+  },
+  "149": {
+   "spotahome_id": "1481046",
+   "opis": "Prosta 2/14 m 151 pok. 2"
+  },
+  "150": {
+   "spotahome_id": "1481047",
+   "opis": "Prosta 2/14 m 151 pok. 3"
+  },
+  "151": {
+   "spotahome_id": "1481048",
+   "opis": "Prosta 2/14 m 151 pok. 4"
+  },
+  "153": {
+   "spotahome_id": "1492561",
+   "opis": "Wynalazek 2A m 7 pok. 1"
+  },
+  "157": {
+   "spotahome_id": "1501168",
+   "opis": "Hoża 29/31 m 87 pok. 1"
+  },
+  "158": {
+   "spotahome_id": "1501169",
+   "opis": "Hoża 29/31 m 87 pok. 2"
+  },
+  "159": {
+   "spotahome_id": "1501170",
+   "opis": "Hoża 29/31 m 87 pok. 3"
+  },
+  "160": {
+   "spotahome_id": "1501172",
+   "opis": "Żelazna 76 m 14 pok. 1"
+  },
+  "161": {
+   "spotahome_id": "1501173",
+   "opis": "Żelazna 76 m 14 pok. 2"
+  },
+  "162": {
+   "spotahome_id": "1501174",
+   "opis": "Żelazna 76 m 14 pok. 3"
+  },
+  "166": {
+   "spotahome_id": "1528045",
+   "opis": "Wilcza 70 m 9 pok. 1"
+  },
+  "167": {
+   "spotahome_id": "1528046",
+   "opis": "Wilcza 70 m 9 pok. 2"
+  },
+  "168": {
+   "spotahome_id": "1528047",
+   "opis": "Wilcza 70 m 9 pok. 3"
+  },
+  "169": {
+   "spotahome_id": "1295474",
+   "opis": "Szlak 53 m 7 Kraków pok. 4"
+  },
+  "172": {
+   "spotahome_id": "1604654",
+   "opis": "Chłodna 11 m 1108 pok. C"
+  },
+  "173": {
+   "spotahome_id": "1518106",
+   "opis": "Zgoda 13 m 12 pok. C"
+  },
+  "175": {
+   "spotahome_id": "1518107",
+   "opis": "Złota 11 m 56 pok. C"
+  },
+  "179": {
+   "spotahome_id": "1603168",
+   "opis": "Trojdena 5 m 41 pok. C"
+  },
+  "185": {
+   "spotahome_id": "1603157",
+   "opis": "Krucza 23/31 m 46 pok. C"
+  },
+  "188": {
+   "spotahome_id": "1518108",
+   "opis": "Zgoda 12 m 200 pok. C"
+  },
+  "201": {
+   "spotahome_id": "1252461",
+   "opis": "Zgoda 12 m 54 pok. 1"
+  },
+  "218": {
+   "spotahome_id": "1641346",
+   "opis": "Jana Pawła II 36 m 156 pok. 1"
+  },
+  "219": {
+   "spotahome_id": "1641347",
+   "opis": "Jana Pawła II 36 m 156 pok. 2"
+  },
+  "220": {
+   "spotahome_id": "1641348",
+   "opis": "Jana Pawła II 36 m 156 pok. 3"
+  },
+  "227": {
+   "spotahome_id": "1492562",
+   "opis": "Wynalazek 2A m 7 pok. 3"
+  }
+ }
+}
