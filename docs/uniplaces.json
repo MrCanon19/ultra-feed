@@ -2,7 +2,7 @@
  "provider": "Ultra Rooms",
  "source": "SON (System Obsługi Najmu)",
  "integration_type": "availabilities_and_price",
- "updated_at": "2026-12-07T23:19:38+00:00",
+ "updated_at": "2026-12-08T12:56:40+00:00",
  "listings": [
   {
    "listing_reference_id": "182",
@@ -2103,8 +2103,13 @@
    "postal_code": "02-372",
    "room_name": "Room 2",
    "size_sqm": 8,
-   "available_from": "2026-12-08",
-   "blocked_periods": [],
+   "available_from": "2027-01-06",
+   "blocked_periods": [
+    {
+     "from": "2026-12-08",
+     "to": "2027-01-05"
+    }
+   ],
    "currency_code": "PLN",
    "rents": 1800,
    "deposit": {
