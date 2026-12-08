@@ -32,6 +32,7 @@ class Son:
 
     def get(self, endpoint, params=None):
         url = f"{SON_BASE}/{endpoint}" + (f"?{urllib.parse.urlencode(params)}" if params else "")
+        ostatni = "HTTP 429/503"
         for proba in range(5):
             req = urllib.request.Request(url, headers={
                 "X-SON-TOKEN": self.token, "X-Requested-With": "XMLHttpRequest", "User-Agent": "ultra-feed"})
@@ -43,9 +44,13 @@ class Son:
                     time.sleep(int(e.headers.get("Retry-After") or 5))
                     continue
                 raise RuntimeError(f"SON {endpoint}: HTTP {e.code}") from None
-            except (urllib.error.URLError, TimeoutError):
+            except (urllib.error.URLError, TimeoutError) as e:
+                if "CERTIFICATE_VERIFY_FAILED" in str(e):  # lokalny Python z python.org: to nie awaria SON
+                    raise RuntimeError("Brak certyfikatów w Pythonie: export SSL_CERT_FILE=$(python3 -c "
+                                       "\"import certifi;print(certifi.where())\")") from None
+                ostatni = e
                 time.sleep(3 * (proba + 1))
-        raise RuntimeError(f"SON {endpoint}: brak odpowiedzi po 5 próbach")
+        raise RuntimeError(f"SON {endpoint}: brak odpowiedzi po 5 próbach ({ostatni})")
 
     def lista(self, endpoint, params=None):
         wynik, strona = [], 1
