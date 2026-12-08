@@ -4,7 +4,7 @@ Plik JSON z wolnymi terminami i cenami pokoi Ultra, liczony co godzinę prosto z
 
 - **Adres feedu Uniplaces:** https://mrcanon19.github.io/ultra-feed/uniplaces.json
 - **Uniplaces:** mail z adresem wysłany na key@uniplaces.com 07.12.2026 10:20 (konto najem); czekamy, aż podepną.
-- **Spotahome:** jeszcze nie; czeka na odpowiedź Hollie. Ich feed wymaga całych ogłoszeń (tytuł po angielsku, min. 5 zdjęć, współrzędne), a SON nie ma zdjęć ani współrzędnych (sprawdzone 07.12); ogłoszenia utworzone z feedu znikają, gdy wypadną z pliku.
+- **Spotahome:** jeszcze nie. Hollie 08.12: jest wersja skrócona („compressed”), tylko kalendarz i ceny, bez tytułów i zdjęć; ogłoszeń spoza feedu nie rusza. Czekamy na jej format (nie ma go w PDF-ie od Hollie ani publicznie); potem dopisujemy `spotahome.json`, wysyłamy jej link, a ich zespół wdraża to w kilka dni.
 
 ## Skąd są dane
 
