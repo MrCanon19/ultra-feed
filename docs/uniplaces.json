@@ -2,7 +2,7 @@
  "provider": "Ultra Rooms",
  "source": "SON (System Obsługi Najmu)",
  "integration_type": "availabilities_and_price",
- "updated_at": "2026-12-11T03:14:08+00:00",
+ "updated_at": "2026-12-11T20:42:16+00:00",
  "listings": [
   {
    "listing_reference_id": "182",
@@ -1150,11 +1150,11 @@
    "postal_code": "00-132",
    "room_name": "Room 3",
    "size_sqm": null,
-   "available_from": "2027-02-16",
+   "available_from": "2027-07-01",
    "blocked_periods": [
     {
      "from": "2026-12-11",
-     "to": "2027-02-15"
+     "to": "2027-06-30"
     }
    ],
    "currency_code": "PLN",
@@ -2317,11 +2317,11 @@
    "postal_code": "00-830",
    "room_name": "Room 1",
    "size_sqm": 12,
-   "available_from": "2027-07-16",
+   "available_from": "2027-02-16",
    "blocked_periods": [
     {
      "from": "2026-12-11",
-     "to": "2027-07-15"
+     "to": "2027-02-15"
     }
    ],
    "currency_code": "PLN",
@@ -3941,11 +3941,11 @@
    "postal_code": "00-019",
    "room_name": "Cała nieruchomość",
    "size_sqm": null,
-   "available_from": "2027-02-28",
+   "available_from": "2027-02-15",
    "blocked_periods": [
     {
      "from": "2026-12-11",
-     "to": "2027-02-27"
+     "to": "2027-02-14"
     }
    ],
    "currency_code": "PLN",
