@@ -2,7 +2,7 @@
  "provider": "Ultra Rooms",
  "source": "SON (System Obsługi Najmu)",
  "integration_type": "availabilities_and_price",
- "updated_at": "2026-12-10T09:23:15+00:00",
+ "updated_at": "2026-12-11T03:14:08+00:00",
  "listings": [
   {
    "listing_reference_id": "182",
@@ -12,7 +12,7 @@
    "postal_code": "02-797",
    "room_name": "Cała nieruchomość",
    "size_sqm": null,
-   "available_from": "2026-12-10",
+   "available_from": "2026-12-11",
    "blocked_periods": [],
    "currency_code": "PLN",
    "rents": 5200,
@@ -32,7 +32,7 @@
    "available_from": "2027-02-16",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-15"
     }
    ],
@@ -54,7 +54,7 @@
    "available_from": "2027-03-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-28"
     }
    ],
@@ -76,7 +76,7 @@
    "available_from": "2027-07-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-06-30"
     }
    ],
@@ -95,7 +95,7 @@
    "postal_code": "02-508",
    "room_name": "Room 1",
    "size_sqm": 8,
-   "available_from": "2026-12-10",
+   "available_from": "2026-12-11",
    "blocked_periods": [
     {
      "from": "2026-12-18",
@@ -120,7 +120,7 @@
    "available_from": "2027-01-21",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-01-20"
     }
    ],
@@ -142,7 +142,7 @@
    "available_from": "2026-12-21",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2026-12-20"
     }
    ],
@@ -164,7 +164,7 @@
    "available_from": "2027-02-08",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-07"
     }
    ],
@@ -183,7 +183,7 @@
    "postal_code": "02-508",
    "room_name": "Room 5",
    "size_sqm": 10,
-   "available_from": "2026-12-10",
+   "available_from": "2026-12-11",
    "blocked_periods": [
     {
      "from": "2026-12-18",
@@ -208,7 +208,7 @@
    "available_from": "2027-02-16",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-15"
     }
    ],
@@ -230,7 +230,7 @@
    "available_from": "2027-02-16",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-15"
     }
    ],
@@ -252,7 +252,7 @@
    "available_from": "2027-02-16",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-15"
     }
    ],
@@ -274,7 +274,7 @@
    "available_from": "2027-02-16",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-15"
     }
    ],
@@ -296,7 +296,7 @@
    "available_from": "2027-02-16",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-15"
     }
    ],
@@ -318,7 +318,7 @@
    "available_from": "2027-03-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-28"
     }
    ],
@@ -340,7 +340,7 @@
    "available_from": "2027-02-16",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-15"
     }
    ],
@@ -362,7 +362,7 @@
    "available_from": "2027-02-16",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-15"
     }
    ],
@@ -384,7 +384,7 @@
    "available_from": "2027-03-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-28"
     }
    ],
@@ -406,7 +406,7 @@
    "available_from": "2027-03-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-28"
     }
    ],
@@ -428,7 +428,7 @@
    "available_from": "2027-02-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-01-31"
     }
    ],
@@ -450,7 +450,7 @@
    "available_from": "2027-03-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-28"
     }
    ],
@@ -472,7 +472,7 @@
    "available_from": "2027-02-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-01-31"
     }
    ],
@@ -494,7 +494,7 @@
    "available_from": "2027-03-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-28"
     }
    ],
@@ -516,7 +516,7 @@
    "available_from": "2027-03-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-28"
     }
    ],
@@ -535,7 +535,7 @@
    "postal_code": "02-591",
    "room_name": "Cała nieruchomość",
    "size_sqm": null,
-   "available_from": "2026-12-10",
+   "available_from": "2026-12-11",
    "blocked_periods": [],
    "currency_code": "PLN",
    "rents": 4500,
@@ -555,7 +555,7 @@
    "available_from": "2026-12-21",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2026-12-20"
     }
    ],
@@ -577,7 +577,7 @@
    "available_from": "2027-02-16",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-15"
     }
    ],
@@ -599,7 +599,7 @@
    "available_from": "2027-02-16",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-15"
     }
    ],
@@ -621,7 +621,7 @@
    "available_from": "2027-09-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-08-31"
     }
    ],
@@ -643,7 +643,7 @@
    "available_from": "2027-03-08",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-03-07"
     }
    ],
@@ -665,7 +665,7 @@
    "available_from": "2027-02-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-01-31"
     }
    ],
@@ -687,7 +687,7 @@
    "available_from": "2027-02-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-01-31"
     },
     {
@@ -713,7 +713,7 @@
    "available_from": "2027-01-03",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-01-02"
     }
    ],
@@ -735,7 +735,7 @@
    "available_from": "2027-07-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-06-30"
     }
    ],
@@ -757,7 +757,7 @@
    "available_from": "2027-07-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-06-30"
     }
    ],
@@ -779,7 +779,7 @@
    "available_from": "2027-07-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-06-30"
     }
    ],
@@ -801,7 +801,7 @@
    "available_from": "2027-02-16",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-15"
     }
    ],
@@ -823,7 +823,7 @@
    "available_from": "2027-02-16",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-15"
     }
    ],
@@ -845,7 +845,7 @@
    "available_from": "2027-03-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-28"
     }
    ],
@@ -867,7 +867,7 @@
    "available_from": "2027-02-15",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-14"
     }
    ],
@@ -889,7 +889,7 @@
    "available_from": "2027-02-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-01-31"
     }
    ],
@@ -911,7 +911,7 @@
    "available_from": "2027-08-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-07-31"
     }
    ],
@@ -933,7 +933,7 @@
    "available_from": "2027-03-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-28"
     }
    ],
@@ -955,7 +955,7 @@
    "available_from": "2027-07-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-06-30"
     }
    ],
@@ -977,7 +977,7 @@
    "available_from": "2027-07-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-06-30"
     }
    ],
@@ -999,7 +999,7 @@
    "available_from": "2027-01-21",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-01-20"
     }
    ],
@@ -1021,7 +1021,7 @@
    "available_from": "2027-07-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-06-30"
     }
    ],
@@ -1043,7 +1043,7 @@
    "available_from": "2027-07-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-06-30"
     }
    ],
@@ -1065,7 +1065,7 @@
    "available_from": "2027-02-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-01-31"
     }
    ],
@@ -1087,7 +1087,7 @@
    "available_from": "2027-02-16",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-15"
     }
    ],
@@ -1109,7 +1109,7 @@
    "available_from": "2027-02-17",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-16"
     }
    ],
@@ -1131,7 +1131,7 @@
    "available_from": "2027-02-17",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-16"
     }
    ],
@@ -1153,7 +1153,7 @@
    "available_from": "2027-02-16",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-15"
     }
    ],
@@ -1175,7 +1175,7 @@
    "available_from": "2027-02-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-01-31"
     }
    ],
@@ -1197,7 +1197,7 @@
    "available_from": "2027-02-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-01-31"
     }
    ],
@@ -1219,7 +1219,7 @@
    "available_from": "2027-01-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2026-12-31"
     },
     {
@@ -1242,7 +1242,7 @@
    "postal_code": "00-844",
    "room_name": "Cała nieruchomość",
    "size_sqm": null,
-   "available_from": "2026-12-10",
+   "available_from": "2026-12-11",
    "blocked_periods": [
     {
      "from": "2026-12-15",
@@ -1267,7 +1267,7 @@
    "available_from": "2027-03-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-28"
     }
    ],
@@ -1289,7 +1289,7 @@
    "available_from": "2027-02-18",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-17"
     }
    ],
@@ -1311,7 +1311,7 @@
    "available_from": "2027-06-29",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-06-28"
     }
    ],
@@ -1333,7 +1333,7 @@
    "available_from": "2027-03-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-28"
     }
    ],
@@ -1355,7 +1355,7 @@
    "available_from": "2027-03-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-28"
     }
    ],
@@ -1377,7 +1377,7 @@
    "available_from": "2027-03-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-28"
     }
    ],
@@ -1399,7 +1399,7 @@
    "available_from": "2027-07-16",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-07-15"
     }
    ],
@@ -1421,7 +1421,7 @@
    "available_from": "2027-07-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-06-30"
     }
    ],
@@ -1443,7 +1443,7 @@
    "available_from": "2027-07-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-06-30"
     }
    ],
@@ -1465,7 +1465,7 @@
    "available_from": "2027-03-04",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-03-03"
     }
    ],
@@ -1487,7 +1487,7 @@
    "available_from": "2027-02-16",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-15"
     }
    ],
@@ -1509,7 +1509,7 @@
    "available_from": "2027-02-16",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-15"
     }
    ],
@@ -1531,7 +1531,7 @@
    "available_from": "2027-02-15",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-14"
     }
    ],
@@ -1553,7 +1553,7 @@
    "available_from": "2027-03-02",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-03-01"
     }
    ],
@@ -1575,7 +1575,7 @@
    "available_from": "2027-03-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-28"
     }
    ],
@@ -1597,7 +1597,7 @@
    "available_from": "2027-01-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2026-12-31"
     }
    ],
@@ -1619,7 +1619,7 @@
    "available_from": "2026-12-26",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2026-12-25"
     }
    ],
@@ -1641,7 +1641,7 @@
    "available_from": "2027-03-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-28"
     }
    ],
@@ -1663,7 +1663,7 @@
    "available_from": "2027-03-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-28"
     }
    ],
@@ -1685,7 +1685,7 @@
    "available_from": "2027-03-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-28"
     }
    ],
@@ -1707,7 +1707,7 @@
    "available_from": "2027-02-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-01-31"
     }
    ],
@@ -1729,7 +1729,7 @@
    "available_from": "2027-03-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-28"
     }
    ],
@@ -1751,7 +1751,7 @@
    "available_from": "2027-02-15",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-14"
     }
    ],
@@ -1773,7 +1773,7 @@
    "available_from": "2027-02-16",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-15"
     }
    ],
@@ -1795,7 +1795,7 @@
    "available_from": "2027-02-16",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-15"
     }
    ],
@@ -1814,7 +1814,7 @@
    "postal_code": "03-922",
    "room_name": "Całe mieszkanie",
    "size_sqm": null,
-   "available_from": "2026-12-10",
+   "available_from": "2026-12-11",
    "blocked_periods": [
     {
      "from": "2026-12-19",
@@ -1839,7 +1839,7 @@
    "available_from": "2027-03-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-28"
     }
    ],
@@ -1861,7 +1861,7 @@
    "available_from": "2027-02-16",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-15"
     }
    ],
@@ -1883,7 +1883,7 @@
    "available_from": "2027-02-16",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-15"
     }
    ],
@@ -1905,7 +1905,7 @@
    "available_from": "2027-02-16",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-15"
     }
    ],
@@ -1927,7 +1927,7 @@
    "available_from": "2027-01-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2026-12-31"
     }
    ],
@@ -1949,7 +1949,7 @@
    "available_from": "2027-07-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-06-30"
     }
    ],
@@ -1968,7 +1968,7 @@
    "postal_code": "00-873",
    "room_name": "Room 1",
    "size_sqm": 10,
-   "available_from": "2026-12-10",
+   "available_from": "2026-12-11",
    "blocked_periods": [],
    "currency_code": "PLN",
    "rents": 2400,
@@ -1985,7 +1985,7 @@
    "postal_code": "00-873",
    "room_name": "Room 2",
    "size_sqm": 82,
-   "available_from": "2026-12-10",
+   "available_from": "2026-12-11",
    "blocked_periods": [],
    "currency_code": "PLN",
    "rents": 2200,
@@ -2002,7 +2002,7 @@
    "postal_code": "00-873",
    "room_name": "Room 3",
    "size_sqm": 8,
-   "available_from": "2026-12-10",
+   "available_from": "2026-12-11",
    "blocked_periods": [],
    "currency_code": "PLN",
    "rents": 2300,
@@ -2022,7 +2022,7 @@
    "available_from": "2027-08-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-07-31"
     }
    ],
@@ -2044,7 +2044,7 @@
    "available_from": "2027-02-16",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-15"
     }
    ],
@@ -2066,7 +2066,7 @@
    "available_from": "2027-07-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-06-30"
     }
    ],
@@ -2088,7 +2088,7 @@
    "available_from": "2027-02-22",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-21"
     }
    ],
@@ -2110,7 +2110,7 @@
    "available_from": "2027-01-06",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-01-05"
     }
    ],
@@ -2132,7 +2132,7 @@
    "available_from": "2026-12-21",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2026-12-20"
     },
     {
@@ -2158,7 +2158,7 @@
    "available_from": "2027-01-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2026-12-31"
     },
     {
@@ -2184,7 +2184,7 @@
    "available_from": "2027-09-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-08-31"
     }
    ],
@@ -2206,7 +2206,7 @@
    "available_from": "2026-12-18",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2026-12-17"
     },
     {
@@ -2232,7 +2232,7 @@
    "available_from": "2027-02-11",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-10"
     }
    ],
@@ -2254,7 +2254,7 @@
    "available_from": "2027-02-16",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-15"
     }
    ],
@@ -2276,7 +2276,7 @@
    "available_from": "2027-02-15",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-14"
     }
    ],
@@ -2298,7 +2298,7 @@
    "available_from": "2027-02-16",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-15"
     }
    ],
@@ -2320,7 +2320,7 @@
    "available_from": "2027-07-16",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-07-15"
     }
    ],
@@ -2342,7 +2342,7 @@
    "available_from": "2027-03-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-28"
     }
    ],
@@ -2364,7 +2364,7 @@
    "available_from": "2027-07-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-06-30"
     }
    ],
@@ -2386,7 +2386,7 @@
    "available_from": "2027-02-16",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-15"
     }
    ],
@@ -2408,7 +2408,7 @@
    "available_from": "2027-02-17",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-16"
     }
    ],
@@ -2430,7 +2430,7 @@
    "available_from": "2027-01-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2026-12-31"
     }
    ],
@@ -2452,7 +2452,7 @@
    "available_from": "2028-01-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-12-31"
     }
    ],
@@ -2474,7 +2474,7 @@
    "available_from": "2027-07-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-06-30"
     }
    ],
@@ -2496,7 +2496,7 @@
    "available_from": "2027-08-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-07-31"
     }
    ],
@@ -2518,7 +2518,7 @@
    "available_from": "2027-02-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-01-31"
     }
    ],
@@ -2540,7 +2540,7 @@
    "available_from": "2027-02-14",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-13"
     }
    ],
@@ -2562,7 +2562,7 @@
    "available_from": "2027-07-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-06-30"
     }
    ],
@@ -2584,7 +2584,7 @@
    "available_from": "2027-09-16",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-09-15"
     }
    ],
@@ -2606,7 +2606,7 @@
    "available_from": "2027-02-16",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-15"
     }
    ],
@@ -2628,7 +2628,7 @@
    "available_from": "2027-02-16",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-15"
     }
    ],
@@ -2650,7 +2650,7 @@
    "available_from": "2027-02-16",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-15"
     }
    ],
@@ -2672,7 +2672,7 @@
    "available_from": "2027-02-16",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-15"
     }
    ],
@@ -2694,7 +2694,7 @@
    "available_from": "2027-02-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-01-31"
     }
    ],
@@ -2716,7 +2716,7 @@
    "available_from": "2027-03-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-28"
     }
    ],
@@ -2738,7 +2738,7 @@
    "available_from": "2027-02-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-01-31"
     }
    ],
@@ -2760,7 +2760,7 @@
    "available_from": "2027-01-02",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-01-01"
     }
    ],
@@ -2782,7 +2782,7 @@
    "available_from": "2027-02-15",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-14"
     }
    ],
@@ -2804,7 +2804,7 @@
    "available_from": "2027-02-16",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-15"
     }
    ],
@@ -2826,7 +2826,7 @@
    "available_from": "2027-02-14",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-13"
     }
    ],
@@ -2848,7 +2848,7 @@
    "available_from": "2027-07-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-06-30"
     }
    ],
@@ -2870,7 +2870,7 @@
    "available_from": "2027-03-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-28"
     }
    ],
@@ -2892,7 +2892,7 @@
    "available_from": "2027-03-16",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-03-15"
     }
    ],
@@ -2914,7 +2914,7 @@
    "available_from": "2026-12-16",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2026-12-15"
     }
    ],
@@ -2936,7 +2936,7 @@
    "available_from": "2026-12-28",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2026-12-27"
     }
    ],
@@ -2955,7 +2955,7 @@
    "postal_code": "03-980",
    "room_name": "Room 2",
    "size_sqm": 6.5,
-   "available_from": "2026-12-10",
+   "available_from": "2026-12-11",
    "blocked_periods": [],
    "currency_code": "PLN",
    "rents": 1550,
@@ -2972,7 +2972,7 @@
    "postal_code": "03-980",
    "room_name": "Room 3",
    "size_sqm": 9,
-   "available_from": "2026-12-10",
+   "available_from": "2026-12-11",
    "blocked_periods": [],
    "currency_code": "PLN",
    "rents": 1600,
@@ -2989,7 +2989,7 @@
    "postal_code": "03-980",
    "room_name": "Room 4",
    "size_sqm": 9,
-   "available_from": "2026-12-10",
+   "available_from": "2026-12-11",
    "blocked_periods": [],
    "currency_code": "PLN",
    "rents": 1600,
@@ -3009,7 +3009,7 @@
    "available_from": "2026-12-14",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2026-12-13"
     }
    ],
@@ -3028,7 +3028,7 @@
    "postal_code": "03-980",
    "room_name": "Room 6",
    "size_sqm": 6.5,
-   "available_from": "2026-12-10",
+   "available_from": "2026-12-11",
    "blocked_periods": [],
    "currency_code": "PLN",
    "rents": 1550,
@@ -3048,7 +3048,7 @@
    "available_from": "2027-02-16",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-15"
     }
    ],
@@ -3070,7 +3070,7 @@
    "available_from": "2027-01-11",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-01-10"
     }
    ],
@@ -3092,7 +3092,7 @@
    "available_from": "2027-02-17",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-16"
     }
    ],
@@ -3114,7 +3114,7 @@
    "available_from": "2026-12-18",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2026-12-17"
     }
    ],
@@ -3136,7 +3136,7 @@
    "available_from": "2027-02-17",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-16"
     }
    ],
@@ -3158,7 +3158,7 @@
    "available_from": "2027-02-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-01-31"
     },
     {
@@ -3184,7 +3184,7 @@
    "available_from": "2027-07-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-06-30"
     }
    ],
@@ -3206,10 +3206,6 @@
    "available_from": "2026-12-11",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
-     "to": "2026-12-10"
-    },
-    {
      "from": "2026-12-12",
      "to": "2027-06-11"
     }
@@ -3229,11 +3225,11 @@
    "postal_code": "31-153",
    "room_name": "Room 2",
    "size_sqm": 15,
-   "available_from": "2027-02-23",
+   "available_from": "2027-07-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
-     "to": "2027-02-22"
+     "from": "2026-12-11",
+     "to": "2027-06-30"
     }
    ],
    "currency_code": "PLN",
@@ -3254,7 +3250,7 @@
    "available_from": "2027-07-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-06-30"
     }
    ],
@@ -3276,7 +3272,7 @@
    "available_from": "2027-07-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-06-30"
     }
    ],
@@ -3298,7 +3294,7 @@
    "available_from": "2027-03-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-28"
     }
    ],
@@ -3320,7 +3316,7 @@
    "available_from": "2027-03-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-28"
     }
    ],
@@ -3342,7 +3338,7 @@
    "available_from": "2027-02-16",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-15"
     }
    ],
@@ -3364,7 +3360,7 @@
    "available_from": "2027-02-16",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-15"
     }
    ],
@@ -3386,7 +3382,7 @@
    "available_from": "2027-02-16",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-15"
     }
    ],
@@ -3408,7 +3404,7 @@
    "available_from": "2026-12-20",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2026-12-19"
     }
    ],
@@ -3430,7 +3426,7 @@
    "available_from": "2027-07-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-06-30"
     }
    ],
@@ -3452,7 +3448,7 @@
    "available_from": "2027-02-16",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-15"
     }
    ],
@@ -3474,7 +3470,7 @@
    "available_from": "2027-02-16",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-15"
     }
    ],
@@ -3493,7 +3489,7 @@
    "postal_code": "00-851",
    "room_name": "Room 1",
    "size_sqm": 20,
-   "available_from": "2026-12-10",
+   "available_from": "2026-12-11",
    "blocked_periods": [
     {
      "from": "2026-12-27",
@@ -3518,7 +3514,7 @@
    "available_from": "2027-02-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-01-31"
     },
     {
@@ -3544,7 +3540,7 @@
    "available_from": "2026-12-22",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2026-12-21"
     },
     {
@@ -3574,7 +3570,7 @@
    "available_from": "2027-02-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-01-31"
     }
    ],
@@ -3596,12 +3592,8 @@
    "available_from": "2027-02-16",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-15"
-    },
-    {
-     "from": "2027-02-23",
-     "to": "2027-06-30"
     }
    ],
    "currency_code": "PLN",
@@ -3622,7 +3614,7 @@
    "available_from": "2027-02-16",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-15"
     }
    ],
@@ -3644,7 +3636,7 @@
    "available_from": "2027-03-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-28"
     }
    ],
@@ -3666,7 +3658,7 @@
    "available_from": "2027-07-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-06-30"
     }
    ],
@@ -3688,7 +3680,7 @@
    "available_from": "2027-07-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-06-30"
     }
    ],
@@ -3710,7 +3702,7 @@
    "available_from": "2027-07-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-06-30"
     }
    ],
@@ -3732,7 +3724,7 @@
    "available_from": "2027-02-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-01-31"
     }
    ],
@@ -3754,7 +3746,7 @@
    "available_from": "2027-02-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-01-31"
     }
    ],
@@ -3776,7 +3768,7 @@
    "available_from": "2027-02-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-01-31"
     }
    ],
@@ -3798,7 +3790,7 @@
    "available_from": "2027-05-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-04-30"
     }
    ],
@@ -3820,7 +3812,7 @@
    "available_from": "2027-02-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-01-31"
     }
    ],
@@ -3842,7 +3834,7 @@
    "available_from": "2027-05-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-04-30"
     }
    ],
@@ -3864,7 +3856,7 @@
    "available_from": "2027-02-08",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-07"
     }
    ],
@@ -3886,7 +3878,7 @@
    "available_from": "2027-07-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-06-30"
     }
    ],
@@ -3908,7 +3900,7 @@
    "available_from": "2027-07-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-06-30"
     }
    ],
@@ -3930,7 +3922,7 @@
    "available_from": "2027-07-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-06-30"
     }
    ],
@@ -3952,7 +3944,7 @@
    "available_from": "2027-02-28",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-27"
     }
    ],
@@ -3974,7 +3966,7 @@
    "available_from": "2027-02-16",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-15"
     }
    ],
@@ -3996,7 +3988,7 @@
    "available_from": "2027-02-16",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-15"
     }
    ],
@@ -4018,7 +4010,7 @@
    "available_from": "2027-02-16",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-15"
     }
    ],
@@ -4040,7 +4032,7 @@
    "available_from": "2027-02-16",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-15"
     }
    ],
@@ -4062,7 +4054,7 @@
    "available_from": "2027-02-16",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-15"
     }
    ],
@@ -4084,7 +4076,7 @@
    "available_from": "2027-02-16",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-02-15"
     }
    ],
@@ -4106,7 +4098,7 @@
    "available_from": "2027-07-01",
    "blocked_periods": [
     {
-     "from": "2026-12-10",
+     "from": "2026-12-11",
      "to": "2027-06-30"
     }
    ],
