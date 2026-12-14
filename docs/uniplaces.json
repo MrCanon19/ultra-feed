@@ -2,7 +2,7 @@
  "provider": "Ultra Rooms",
  "source": "SON (System Obsługi Najmu)",
  "integration_type": "availabilities_and_price",
- "updated_at": "2026-12-14T11:21:01+00:00",
+ "updated_at": "2026-12-14T12:19:44+00:00",
  "listings": [
   {
    "listing_reference_id": "182",
@@ -1106,11 +1106,11 @@
    "postal_code": "00-132",
    "room_name": "Room 1",
    "size_sqm": null,
-   "available_from": "2027-02-17",
+   "available_from": "2027-07-01",
    "blocked_periods": [
     {
      "from": "2026-12-14",
-     "to": "2027-02-16"
+     "to": "2027-06-30"
     }
    ],
    "currency_code": "PLN",
@@ -1128,11 +1128,11 @@
    "postal_code": "00-132",
    "room_name": "Room 2",
    "size_sqm": null,
-   "available_from": "2027-02-17",
+   "available_from": "2027-07-01",
    "blocked_periods": [
     {
      "from": "2026-12-14",
-     "to": "2027-02-16"
+     "to": "2027-06-30"
     }
    ],
    "currency_code": "PLN",
@@ -1968,8 +1968,13 @@
    "postal_code": "00-873",
    "room_name": "Room 1",
    "size_sqm": 10,
-   "available_from": "2026-12-14",
-   "blocked_periods": [],
+   "available_from": "2027-01-09",
+   "blocked_periods": [
+    {
+     "from": "2026-12-14",
+     "to": "2027-01-08"
+    }
+   ],
    "currency_code": "PLN",
    "rents": 2400,
    "deposit": {
@@ -1986,7 +1991,12 @@
    "room_name": "Room 2",
    "size_sqm": 82,
    "available_from": "2026-12-14",
-   "blocked_periods": [],
+   "blocked_periods": [
+    {
+     "from": "2026-12-27",
+     "to": "2027-01-27"
+    }
+   ],
    "currency_code": "PLN",
    "rents": 2200,
    "deposit": {
@@ -2003,7 +2013,12 @@
    "room_name": "Room 3",
    "size_sqm": 8,
    "available_from": "2026-12-14",
-   "blocked_periods": [],
+   "blocked_periods": [
+    {
+     "from": "2026-12-29",
+     "to": "2027-01-29"
+    }
+   ],
    "currency_code": "PLN",
    "rents": 2300,
    "deposit": {
@@ -2471,10 +2486,14 @@
    "postal_code": "00-849",
    "room_name": "Room 3",
    "size_sqm": 18,
-   "available_from": "2027-07-01",
+   "available_from": "2026-12-31",
    "blocked_periods": [
     {
      "from": "2026-12-14",
+     "to": "2026-12-30"
+    },
+    {
+     "from": "2027-01-01",
      "to": "2027-06-30"
     }
    ],
@@ -3006,8 +3025,13 @@
    "postal_code": "03-980",
    "room_name": "Room 5",
    "size_sqm": 12,
-   "available_from": "2026-12-14",
-   "blocked_periods": [],
+   "available_from": "2027-01-18",
+   "blocked_periods": [
+    {
+     "from": "2026-12-14",
+     "to": "2027-01-17"
+    }
+   ],
    "currency_code": "PLN",
    "rents": 1800,
    "deposit": {
@@ -4024,11 +4048,11 @@
    "postal_code": "00-802",
    "room_name": "Room 2",
    "size_sqm": 12,
-   "available_from": "2027-02-16",
+   "available_from": "2027-07-01",
    "blocked_periods": [
     {
      "from": "2026-12-14",
-     "to": "2027-02-15"
+     "to": "2027-06-30"
     }
    ],
    "currency_code": "PLN",
