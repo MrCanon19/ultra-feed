@@ -32,7 +32,7 @@ class Son:
 
     def get(self, endpoint, params=None):
         url = f"{SON_BASE}/{endpoint}" + (f"?{urllib.parse.urlencode(params)}" if params else "")
-        ostatni = "HTTP 429/503"
+        ostatni = None
         for proba in range(5):
             req = urllib.request.Request(url, headers={
                 "X-SON-TOKEN": self.token, "X-Requested-With": "XMLHttpRequest", "User-Agent": "ultra-feed"})
@@ -40,8 +40,10 @@ class Son:
                 with urllib.request.urlopen(req, timeout=60) as r:
                     return json.load(r)
             except urllib.error.HTTPError as e:
-                if e.code in (429, 503):
-                    time.sleep(int(e.headers.get("Retry-After") or 5))
+                # 500 z SON bywa chwilowe (23.12.2026: jeden przebieg padł, następny przeszedł)
+                if e.code in (429, 500, 502, 503, 504):
+                    ostatni = f"HTTP {e.code}"
+                    time.sleep(int(e.headers.get("Retry-After") or 5 * (proba + 1)))
                     continue
                 raise RuntimeError(f"SON {endpoint}: HTTP {e.code}") from None
             except (urllib.error.URLError, TimeoutError) as e:
