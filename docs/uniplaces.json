@@ -2,7 +2,7 @@
  "provider": "Ultra Rooms",
  "source": "SON (System Obsługi Najmu)",
  "integration_type": "availabilities_and_price",
- "updated_at": "2026-12-27T23:20:32+00:00",
+ "updated_at": "2026-12-28T09:21:22+00:00",
  "listings": [
   {
    "listing_reference_id": "182",
@@ -1612,7 +1612,12 @@
    "room_name": "Room 4",
    "size_sqm": 20,
    "available_from": "2026-12-28",
-   "blocked_periods": [],
+   "blocked_periods": [
+    {
+     "from": "2027-02-01",
+     "to": "2027-06-30"
+    }
+   ],
    "currency_code": "PLN",
    "rents": 2500,
    "deposit": {
