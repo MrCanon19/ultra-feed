@@ -2,7 +2,7 @@
  "provider": "Ultra Rooms",
  "source": "SON (System Obsługi Najmu)",
  "integration_type": "availabilities_and_price",
- "updated_at": "2026-12-28T13:21:59+00:00",
+ "updated_at": "2026-12-28T15:21:09+00:00",
  "listings": [
   {
    "listing_reference_id": "182",
@@ -559,6 +559,40 @@
    "deposit": {
     "currency": "PLN",
     "value": 5500
+   }
+  },
+  {
+   "listing_reference_id": "250",
+   "property_reference_id": "91",
+   "address": "Bitwy Warszawskiej 12/51, 02-366 Warszawa, Ochota",
+   "city": "Warszawa",
+   "postal_code": "02-366",
+   "room_name": "Room 1",
+   "size_sqm": 10,
+   "available_from": "2026-12-28",
+   "blocked_periods": [],
+   "currency_code": "PLN",
+   "rents": 2400,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2400
+   }
+  },
+  {
+   "listing_reference_id": "251",
+   "property_reference_id": "91",
+   "address": "Bitwy Warszawskiej 12/51, 02-366 Warszawa, Ochota",
+   "city": "Warszawa",
+   "postal_code": "02-366",
+   "room_name": "Room 2",
+   "size_sqm": 18,
+   "available_from": "2026-12-28",
+   "blocked_periods": [],
+   "currency_code": "PLN",
+   "rents": 2800,
+   "deposit": {
+    "currency": "PLN",
+    "value": 2800
    }
   },
   {
