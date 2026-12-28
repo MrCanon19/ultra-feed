@@ -2,7 +2,7 @@
  "provider": "Ultra Rooms",
  "source": "SON (System Obsługi Najmu)",
  "integration_type": "availabilities_and_price",
- "updated_at": "2026-12-28T09:21:22+00:00",
+ "updated_at": "2026-12-28T10:22:15+00:00",
  "listings": [
   {
    "listing_reference_id": "182",
@@ -1479,11 +1479,11 @@
    "postal_code": null,
    "room_name": "Pokój 1",
    "size_sqm": 10,
-   "available_from": "2027-02-16",
+   "available_from": "2027-07-01",
    "blocked_periods": [
     {
      "from": "2026-12-28",
-     "to": "2027-02-15"
+     "to": "2027-06-30"
     }
    ],
    "currency_code": "PLN",
@@ -2240,6 +2240,10 @@
     {
      "from": "2026-12-28",
      "to": "2027-02-10"
+    },
+    {
+     "from": "2027-02-16",
+     "to": "2027-06-30"
     }
    ],
    "currency_code": "PLN",
