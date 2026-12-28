@@ -2,7 +2,7 @@
  "provider": "Ultra Rooms",
  "source": "SON (System Obsługi Najmu)",
  "integration_type": "availabilities_and_price",
- "updated_at": "2026-12-28T10:22:15+00:00",
+ "updated_at": "2026-12-28T11:22:22+00:00",
  "listings": [
   {
    "listing_reference_id": "182",
@@ -2305,11 +2305,11 @@
    "postal_code": "02-116",
    "room_name": "Room 4",
    "size_sqm": null,
-   "available_from": "2027-02-16",
+   "available_from": "2027-07-01",
    "blocked_periods": [
     {
      "from": "2026-12-28",
-     "to": "2027-02-15"
+     "to": "2027-06-30"
     }
    ],
    "currency_code": "PLN",
