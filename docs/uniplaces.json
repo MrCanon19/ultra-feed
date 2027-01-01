@@ -2,7 +2,7 @@
  "provider": "Ultra Rooms",
  "source": "SON (System Obsługi Najmu)",
  "integration_type": "availabilities_and_price",
- "updated_at": "2026-12-31T23:20:32+00:00",
+ "updated_at": "2027-01-01T18:21:06+00:00",
  "listings": [
   {
    "listing_reference_id": "182",
@@ -1558,10 +1558,10 @@
    "postal_code": null,
    "room_name": "Pokój 3",
    "size_sqm": 10,
-   "available_from": "2027-07-16",
+   "available_from": "2027-01-01",
    "blocked_periods": [
     {
-     "from": "2027-01-01",
+     "from": "2027-02-15",
      "to": "2027-07-15"
     }
    ],
